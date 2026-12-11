@@ -171,13 +171,13 @@ public class ScoringController
         String ppReception = points_per_reception_text_box.getText();
         points_per_category.put(ScoringCategory.RECEPTIONS, Double.valueOf(ppReception));
 
-        LeagueScoring.Instance().setScoring(Position.RUNNING_BACK, points_per_category);
+        LeagueScoring.Instance().setScoring(Position.RB, points_per_category);
         
         System.out.println("Runningback scoring:");
         System.out.println();
         for (ScoringCategory category : points_per_category.keySet())
         {
-            double scoringValue = LeagueScoring.Instance().getScoring(Position.RUNNING_BACK, category);
+            double scoringValue = LeagueScoring.Instance().getScoring(Position.RB, category);
             System.out.println("Scoring for category: " + category.toString() + " = " + scoringValue);
         }
         System.out.println();
@@ -208,13 +208,13 @@ public class ScoringController
         String ppFumble = points_per_fumble_text_box.getText();
         points_per_category.put(ScoringCategory.FUMBLES, Double.valueOf(ppFumble));
         
-        LeagueScoring.Instance().setScoring(Position.QUARTER_BACK, points_per_category);
+        LeagueScoring.Instance().setScoring(Position.QB, points_per_category);
         
         System.out.println("Quarterback scoring:");
         System.out.println();
         for (ScoringCategory category : points_per_category.keySet())
         {
-            double scoringValue = LeagueScoring.Instance().getScoring(Position.QUARTER_BACK, category);
+            double scoringValue = LeagueScoring.Instance().getScoring(Position.QB, category);
             System.out.println("Scoring for category: " + category.toString() + " = " + scoringValue);
         }
         System.out.println();
@@ -242,13 +242,13 @@ public class ScoringController
         String ppReception = points_per_reception_text_box.getText();
         points_per_category.put(ScoringCategory.RECEPTIONS, Double.valueOf(ppReception));
         
-        LeagueScoring.Instance().setScoring(Position.WIDE_RECEIVER, points_per_category);
+        LeagueScoring.Instance().setScoring(Position.WR, points_per_category);
         
         System.out.println("Widereceiver scoring:");
         System.out.println();
         for (ScoringCategory category : points_per_category.keySet())
         {
-            double scoringValue = LeagueScoring.Instance().getScoring(Position.WIDE_RECEIVER, category);
+            double scoringValue = LeagueScoring.Instance().getScoring(Position.WR, category);
             System.out.println("Scoring for category: " + category.toString() + " = " + scoringValue);
         }
         System.out.println();
@@ -270,13 +270,13 @@ public class ScoringController
         String ppReception = points_per_reception_text_box.getText();
         points_per_category.put(ScoringCategory.RECEPTIONS, Double.valueOf(ppReception));
         
-        LeagueScoring.Instance().setScoring(Position.TIGHT_END, points_per_category);
+        LeagueScoring.Instance().setScoring(Position.TE, points_per_category);
         
         System.out.println("Tightend scoring:");
         System.out.println();
         for (ScoringCategory category : points_per_category.keySet())
         {
-            double scoringValue = LeagueScoring.Instance().getScoring(Position.TIGHT_END, category);
+            double scoringValue = LeagueScoring.Instance().getScoring(Position.TE, category);
             System.out.println("Scoring for category: " + category.toString() + " = " + scoringValue);
         }
         System.out.println();
@@ -296,13 +296,13 @@ public class ScoringController
         points_per_category.put(ScoringCategory.EXTRA_POINTS, Double.valueOf(ppExtraPoint));
 
         
-        LeagueScoring.Instance().setScoring(Position.KICKER, points_per_category);
+        LeagueScoring.Instance().setScoring(Position.K, points_per_category);
         
         System.out.println("Kicker scoring:");
         System.out.println();
         for (ScoringCategory category : points_per_category.keySet())
         {
-            double scoringValue = LeagueScoring.Instance().getScoring(Position.KICKER, category);
+            double scoringValue = LeagueScoring.Instance().getScoring(Position.K, category);
             System.out.println("Scoring for category: " + category.toString() + " = " + scoringValue);
         }
         System.out.println();
@@ -339,13 +339,13 @@ public class ScoringController
         String ppPointsAllowed = team_defense_points_per_points_allowed_text_box.getText();
         points_per_category.put(ScoringCategory.POINTS_PER_POINTS_ALLOWED, Double.valueOf(ppPointsAllowed));
 
-        LeagueScoring.Instance().setScoring(Position.TEAM_DEFENSE, points_per_category);
+        LeagueScoring.Instance().setScoring(Position.DST, points_per_category);
         
         System.out.println("Team Defense scoring:");
         System.out.println();
         for (ScoringCategory category : points_per_category.keySet())
         {
-            double scoringValue = LeagueScoring.Instance().getScoring(Position.TEAM_DEFENSE, category);
+            double scoringValue = LeagueScoring.Instance().getScoring(Position.DST, category);
             System.out.println("Scoring for category: " + category.toString() + " = " + scoringValue);
         }
         System.out.println();
@@ -376,13 +376,13 @@ public class ScoringController
         String ppAssist = points_per_idp_assist_text_box.getText();
         points_per_category.put(ScoringCategory.ASSISTS, Double.valueOf(ppAssist));
 
-        LeagueScoring.Instance().setScoring(Position.INDIVIDUAL_DEFENSIVE_PLAYER, points_per_category);
+        LeagueScoring.Instance().setScoring(Position.IDP, points_per_category);
         
         System.out.println("Individual Defensive Player scoring:");
         System.out.println();
         for (ScoringCategory category : points_per_category.keySet())
         {
-            double scoringValue = LeagueScoring.Instance().getScoring(Position.INDIVIDUAL_DEFENSIVE_PLAYER, category);
+            double scoringValue = LeagueScoring.Instance().getScoring(Position.IDP, category);
             System.out.println("Scoring for category: " + category.toString() + " = " + scoringValue);
         }
         System.out.println();

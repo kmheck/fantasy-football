@@ -144,7 +144,7 @@ public class TeamDefenseController
         
         
         //TODO: get all TeamDefenses
-        ArrayList<Player> teamDefenses = PlayerPositionCollection.Instance().getPositionCollection(Position.TEAM_DEFENSE);
+        ArrayList<Player> teamDefenses = PlayerPositionCollection.Instance().getPositionCollection(Position.DST);
         if (teamDefenses != null)
         {
             Iterator<Player> i = teamDefenses.iterator();
@@ -170,7 +170,7 @@ public class TeamDefenseController
        boolean onMyTeam = true;
        if (player != null)
        {
-           DraftUtility.draftOrStrikeoutAction(player, onMyTeam, Position.TEAM_DEFENSE);
+           DraftUtility.draftOrStrikeoutAction(player, onMyTeam, Position.DST);
            updateTableView();
        }
 
@@ -186,7 +186,7 @@ public class TeamDefenseController
        boolean onMyTeam = false;
        if (player != null)
        {
-           DraftUtility.draftOrStrikeoutAction(player, onMyTeam, Position.TEAM_DEFENSE);
+           DraftUtility.draftOrStrikeoutAction(player, onMyTeam, Position.DST);
            updateTableView();
        }
     }

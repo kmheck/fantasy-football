@@ -54,13 +54,13 @@ public class LeagueController
         points_per_category.put(ScoringCategory.RECEIVING_YARDS, Double.valueOf(ppRecvYard));
 
         
-        leagueScoring.setScoring(Position.RUNNING_BACK, points_per_category);
+        leagueScoring.setScoring(Position.RB, points_per_category);
         
         System.out.println("Runningback scoring:");
         System.out.println();
         for (ScoringCategory category : points_per_category.keySet())
         {
-            double scoringValue = leagueScoring.getScoring(Position.RUNNING_BACK, category);
+            double scoringValue = leagueScoring.getScoring(Position.RB, category);
             System.out.println("Scoring for category: " + category.toString() + " = " + scoringValue);
         }
         System.out.println();
@@ -88,13 +88,13 @@ public class LeagueController
         String ppInt = points_per_interception_text_box.getText();
         points_per_category.put(ScoringCategory.INTERCEPTIONS, Double.valueOf(ppInt));
         
-        leagueScoring.setScoring(Position.QUARTER_BACK, points_per_category);
+        leagueScoring.setScoring(Position.QB, points_per_category);
         
         System.out.println("Quarterback scoring:");
         System.out.println();
         for (ScoringCategory category : points_per_category.keySet())
         {
-            double scoringValue = leagueScoring.getScoring(Position.QUARTER_BACK, category);
+            double scoringValue = leagueScoring.getScoring(Position.QB, category);
             System.out.println("Scoring for category: " + category.toString() + " = " + scoringValue);
         }
         System.out.println();
@@ -120,13 +120,13 @@ public class LeagueController
         points_per_category.put(ScoringCategory.RECEIVING_YARDS, Double.valueOf(ppRecvYard));
 
         
-        leagueScoring.setScoring(Position.WIDE_RECEIVER, points_per_category);
+        leagueScoring.setScoring(Position.WR, points_per_category);
         
         System.out.println("Widereceiver scoring:");
         System.out.println();
         for (ScoringCategory category : points_per_category.keySet())
         {
-            double scoringValue = leagueScoring.getScoring(Position.WIDE_RECEIVER, category);
+            double scoringValue = leagueScoring.getScoring(Position.WR, category);
             System.out.println("Scoring for category: " + category.toString() + " = " + scoringValue);
         }
         System.out.println();
@@ -146,13 +146,13 @@ public class LeagueController
         points_per_category.put(ScoringCategory.RECEIVING_YARDS, Double.valueOf(ppRecvYard));
 
         
-        leagueScoring.setScoring(Position.TIGHT_END, points_per_category);
+        leagueScoring.setScoring(Position.TE, points_per_category);
         
         System.out.println("Tightend scoring:");
         System.out.println();
         for (ScoringCategory category : points_per_category.keySet())
         {
-            double scoringValue = leagueScoring.getScoring(Position.TIGHT_END, category);
+            double scoringValue = leagueScoring.getScoring(Position.TE, category);
             System.out.println("Scoring for category: " + category.toString() + " = " + scoringValue);
         }
         System.out.println();
@@ -172,13 +172,13 @@ public class LeagueController
         points_per_category.put(ScoringCategory.EXTRA_POINTS, Double.valueOf(ppExtraPoint));
 
         
-        leagueScoring.setScoring(Position.KICKER, points_per_category);
+        leagueScoring.setScoring(Position.K, points_per_category);
         
         System.out.println("Kicker scoring:");
         System.out.println();
         for (ScoringCategory category : points_per_category.keySet())
         {
-            double scoringValue = leagueScoring.getScoring(Position.KICKER, category);
+            double scoringValue = leagueScoring.getScoring(Position.K, category);
             System.out.println("Scoring for category: " + category.toString() + " = " + scoringValue);
         }
         System.out.println();

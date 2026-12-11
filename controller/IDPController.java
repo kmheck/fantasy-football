@@ -142,7 +142,7 @@ public class IDPController
         
         
         this.idpData.removeAll(this.idpData);
-        ArrayList<Player> idps = PlayerPositionCollection.Instance().getPositionCollection(Position.INDIVIDUAL_DEFENSIVE_PLAYER);
+        ArrayList<Player> idps = PlayerPositionCollection.Instance().getPositionCollection(Position.IDP);
         if (idps != null)
         {
             Iterator<Player> i = idps.iterator();
@@ -168,7 +168,7 @@ public class IDPController
        boolean onMyTeam = true;
        if (player != null)
        {
-           DraftUtility.draftOrStrikeoutAction(player, onMyTeam, Position.INDIVIDUAL_DEFENSIVE_PLAYER);
+           DraftUtility.draftOrStrikeoutAction(player, onMyTeam, Position.IDP);
            updateTableView();
        }
 
@@ -184,7 +184,7 @@ public class IDPController
        boolean onMyTeam = false;
        if (player != null)
        {
-           DraftUtility.draftOrStrikeoutAction(player, onMyTeam, Position.INDIVIDUAL_DEFENSIVE_PLAYER);
+           DraftUtility.draftOrStrikeoutAction(player, onMyTeam, Position.IDP);
            updateTableView();
        }
     }

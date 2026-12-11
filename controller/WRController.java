@@ -141,7 +141,7 @@ public class WRController
         this.wrData.removeAll(this.wrData);
         
         //TODO: get all WRs
-        ArrayList<Player> wrs = PlayerPositionCollection.Instance().getPositionCollection(Position.WIDE_RECEIVER);
+        ArrayList<Player> wrs = PlayerPositionCollection.Instance().getPositionCollection(Position.WR);
         if (wrs != null)
         {
             Iterator<Player> i = wrs.iterator();
@@ -167,7 +167,7 @@ public class WRController
         boolean onMyTeam = true;
         if (player != null)
         {
-            DraftUtility.draftOrStrikeoutAction(player, onMyTeam, Position.WIDE_RECEIVER);
+            DraftUtility.draftOrStrikeoutAction(player, onMyTeam, Position.WR);
             updateTableView();
         }
 
@@ -184,7 +184,7 @@ public class WRController
         boolean onMyTeam = false;
         if (player != null)
         {
-            DraftUtility.draftOrStrikeoutAction(player, onMyTeam, Position.WIDE_RECEIVER);
+            DraftUtility.draftOrStrikeoutAction(player, onMyTeam, Position.WR);
             updateTableView();
         }
     }

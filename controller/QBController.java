@@ -158,7 +158,7 @@ public class QBController
         
         
         // Get all QBs
-        ArrayList<Player> qbs = PlayerPositionCollection.Instance().getPositionCollection(Position.QUARTER_BACK);
+        ArrayList<Player> qbs = PlayerPositionCollection.Instance().getPositionCollection(Position.QB);
         if (qbs != null)
         {
             Iterator<Player> i = qbs.iterator();
@@ -189,7 +189,7 @@ public class QBController
         boolean onMyTeam = true;
         if (player != null)
         {
-            DraftUtility.draftOrStrikeoutAction(player, onMyTeam, Position.QUARTER_BACK);
+            DraftUtility.draftOrStrikeoutAction(player, onMyTeam, Position.QB);
             updateTableView();
         }
 
@@ -204,7 +204,7 @@ public class QBController
         boolean onMyTeam = false;
         if (player != null)
         {
-            DraftUtility.draftOrStrikeoutAction(player, onMyTeam, Position.QUARTER_BACK);
+            DraftUtility.draftOrStrikeoutAction(player, onMyTeam, Position.QB);
             updateTableView();
         }
 

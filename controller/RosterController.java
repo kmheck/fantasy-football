@@ -67,26 +67,26 @@ public class RosterController
         Roster.Instance().setRosterSize(Integer.valueOf(this.roster_size_text_box.getText()));
         System.out.println("Set roster size in league to: " + Roster.Instance().getRosterSize());
 
-        Roster.Instance().setNumberOfStarters(Position.QUARTER_BACK, Integer.valueOf(this.qb_starters_text_box.getText()));
-        System.out.println("Number of QB starters: " + Roster.Instance().getNumberOfStarters(Position.QUARTER_BACK));
+        Roster.Instance().setNumberOfStarters(Position.QB, Integer.valueOf(this.qb_starters_text_box.getText()));
+        System.out.println("Number of QB starters: " + Roster.Instance().getNumberOfStarters(Position.QB));
 
-        Roster.Instance().setNumberOfStarters(Position.RUNNING_BACK, Integer.valueOf(this.rb_starters_text_box.getText()));
-        System.out.println("Number of RB starters: " + Roster.Instance().getNumberOfStarters(Position.RUNNING_BACK));
+        Roster.Instance().setNumberOfStarters(Position.RB, Integer.valueOf(this.rb_starters_text_box.getText()));
+        System.out.println("Number of RB starters: " + Roster.Instance().getNumberOfStarters(Position.RB));
 
-        Roster.Instance().setNumberOfStarters(Position.WIDE_RECEIVER, Integer.valueOf(this.wr_starters_text_box.getText()));
-        System.out.println("Number of WR starters: " + Roster.Instance().getNumberOfStarters(Position.WIDE_RECEIVER));
+        Roster.Instance().setNumberOfStarters(Position.WR, Integer.valueOf(this.wr_starters_text_box.getText()));
+        System.out.println("Number of WR starters: " + Roster.Instance().getNumberOfStarters(Position.WR));
 
-        Roster.Instance().setNumberOfStarters(Position.TIGHT_END, Integer.valueOf(this.te_starters_text_box.getText()));
-        System.out.println("Number of TE starters: " + Roster.Instance().getNumberOfStarters(Position.TIGHT_END));
+        Roster.Instance().setNumberOfStarters(Position.TE, Integer.valueOf(this.te_starters_text_box.getText()));
+        System.out.println("Number of TE starters: " + Roster.Instance().getNumberOfStarters(Position.TE));
 
-        Roster.Instance().setNumberOfStarters(Position.TEAM_DEFENSE, Integer.valueOf(this.team_defense_starters_text_box.getText()));
-        System.out.println("Number of Team Defense starters: " + Roster.Instance().getNumberOfStarters(Position.TEAM_DEFENSE));
+        Roster.Instance().setNumberOfStarters(Position.DST, Integer.valueOf(this.team_defense_starters_text_box.getText()));
+        System.out.println("Number of Team Defense starters: " + Roster.Instance().getNumberOfStarters(Position.DST));
 
-        Roster.Instance().setNumberOfStarters(Position.KICKER, Integer.valueOf(this.k_starters_text_box.getText()));
-        System.out.println("Number of K starters: " + Roster.Instance().getNumberOfStarters(Position.KICKER));
+        Roster.Instance().setNumberOfStarters(Position.K, Integer.valueOf(this.k_starters_text_box.getText()));
+        System.out.println("Number of K starters: " + Roster.Instance().getNumberOfStarters(Position.K));
 
-        Roster.Instance().setNumberOfStarters(Position.INDIVIDUAL_DEFENSIVE_PLAYER, Integer.valueOf(this.idp_starters_text_box.getText()));
-        System.out.println("Number of IDP starters: " + Roster.Instance().getNumberOfStarters(Position.INDIVIDUAL_DEFENSIVE_PLAYER));
+        Roster.Instance().setNumberOfStarters(Position.IDP, Integer.valueOf(this.idp_starters_text_box.getText()));
+        System.out.println("Number of IDP starters: " + Roster.Instance().getNumberOfStarters(Position.IDP));
 
         //TODO: How to handle the "flex" positions?
         int number_of_flex_rb_wr_te = Integer.valueOf(this.rb_wr_te_starters_text_box.getText());
@@ -99,14 +99,14 @@ public class RosterController
         eligibleFlexPositions.clear();
         if (number_of_flex_rb_wr_te > 0)
         {
-            eligibleFlexPositions.add(Position.RUNNING_BACK);
-            eligibleFlexPositions.add(Position.WIDE_RECEIVER);
-            eligibleFlexPositions.add(Position.TIGHT_END);
+            eligibleFlexPositions.add(Position.RB);
+            eligibleFlexPositions.add(Position.WR);
+            eligibleFlexPositions.add(Position.TE);
         }
         else if (number_of_flex_wr_te > 0)
         {
-            eligibleFlexPositions.add(Position.WIDE_RECEIVER);
-            eligibleFlexPositions.add(Position.TIGHT_END);
+            eligibleFlexPositions.add(Position.WR);
+            eligibleFlexPositions.add(Position.TE);
         }
         Roster.Instance().setFlexPositions(eligibleFlexPositions);
     }

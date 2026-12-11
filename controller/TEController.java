@@ -140,7 +140,7 @@ public class TEController
         
         
         this.teData.removeAll(this.teData);
-        ArrayList<Player> tes = PlayerPositionCollection.Instance().getPositionCollection(Position.TIGHT_END);
+        ArrayList<Player> tes = PlayerPositionCollection.Instance().getPositionCollection(Position.TE);
         if (tes != null)
         {
             Iterator<Player> i = tes.iterator();
@@ -166,7 +166,7 @@ public class TEController
         boolean onMyTeam = true;
         if (player != null)
         {
-            DraftUtility.draftOrStrikeoutAction(player, onMyTeam, Position.TIGHT_END);
+            DraftUtility.draftOrStrikeoutAction(player, onMyTeam, Position.TE);
             updateTableView();
         }
 
@@ -182,7 +182,7 @@ public class TEController
         boolean onMyTeam = false;
         if (player != null)
         {
-            DraftUtility.draftOrStrikeoutAction(player, onMyTeam, Position.TIGHT_END);
+            DraftUtility.draftOrStrikeoutAction(player, onMyTeam, Position.TE);
             updateTableView();
         }
     }

@@ -122,7 +122,7 @@ public class KController
         TableUtility.formatTableColumnTableCell(this.kDiffColumn);
 
         this.kData.removeAll(this.kData);
-        ArrayList<Player> ks = PlayerPositionCollection.Instance().getPositionCollection(Position.KICKER);
+        ArrayList<Player> ks = PlayerPositionCollection.Instance().getPositionCollection(Position.K);
         if (ks != null)
         {
             Iterator<Player> i = ks.iterator();
@@ -147,7 +147,7 @@ public class KController
         boolean onMyTeam = true;
         if (player != null)
         {
-            DraftUtility.draftOrStrikeoutAction(player, onMyTeam, Position.KICKER);
+            DraftUtility.draftOrStrikeoutAction(player, onMyTeam, Position.K);
             updateTableView();
         }
     }
@@ -162,7 +162,7 @@ public class KController
 
         if (player != null)
         {
-            DraftUtility.draftOrStrikeoutAction(player, onMyTeam, Position.KICKER);
+            DraftUtility.draftOrStrikeoutAction(player, onMyTeam, Position.K);
             updateTableView();
         }
     }

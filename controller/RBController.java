@@ -150,7 +150,7 @@ public class RBController
         
         //TODO: get all RBs
         this.rbData.removeAll(this.rbData);
-        ArrayList<Player> rbs = PlayerPositionCollection.Instance().getPositionCollection(Position.RUNNING_BACK);
+        ArrayList<Player> rbs = PlayerPositionCollection.Instance().getPositionCollection(Position.RB);
         if (rbs != null)
         {
             Iterator<Player> i = rbs.iterator();
@@ -179,7 +179,7 @@ public class RBController
         boolean onMyTeam = true;
         if (player != null)
         {
-            DraftUtility.draftOrStrikeoutAction(player, onMyTeam, Position.RUNNING_BACK);
+            DraftUtility.draftOrStrikeoutAction(player, onMyTeam, Position.RB);
             updateTableView();
         }
 
@@ -194,7 +194,7 @@ public class RBController
         boolean onMyTeam = false;
         if (player != null)
         {
-            DraftUtility.draftOrStrikeoutAction(player, onMyTeam, Position.RUNNING_BACK);
+            DraftUtility.draftOrStrikeoutAction(player, onMyTeam, Position.RB);
             updateTableView();
         }
 
