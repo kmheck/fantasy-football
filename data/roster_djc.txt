@@ -1,0 +1,14 @@
+{
+    "leagueName"                   : "DJC",
+    "numberOfTeamsInLeague"        : 8,
+    "rosterSize"                   : 16,
+    "numberOfQuarterbackStarters"  : 1,
+    "numberOfRunningbackStarters"  : 2,
+    "numberOfWideReceiverStarters" : 2,
+    "numberOfTightEndStarters"     : 1,
+    "numberOfKickerStarters"       : 1,
+    "numberOfTeamDefenseStarters"  : 1,
+    "numberOfIDPStarters"          : 1,
+    "numberOfFlexRBWRTEStarters"   : 1,
+    "numberOfFlexWRTEStarters"     : 0
+}

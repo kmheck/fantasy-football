@@ -1,0 +1,1435 @@
+1	Jahmyr Gibbs	RB	DET	1.8	1.9	1.2		1.11	1	1.26	1.08	1.36	2
+2	Bijan Robinson	RB	ATL	3.7	2.4	2.1		2	2.1	2.64	2.08	1.85	3
+3	Ja'Marr Chase	WR	CIN	5.4	3.9	3.6		3.11	3.1	8.35	3	3.21	4
+4	Puka Nacua	WR	LA	9.3	4	5.1		5.33	4.3	16.93	5.83	4.87	6
+5	Jonathan Taylor	RB	IND	7.6	6.4	5.8		6.33	7.4	2.92	6.25	8.16	7
+6	Christian McCaffrey	RB	SF	9.4	5.3	6.3		8.11	6.1	7.65	6.83	7.22	8
+7	Jaxon Smith-Njigba	WR	SEA	4.6	6.7	7.5		4.78	5.8	7.65	6.83	5.72	10
+8	Amon-Ra St. Brown	WR	DET	8.4	8.7	7.9		9.33	7.3	9.93	7.67	6.93	9
+9	James Cook	RB	BUF	13.1	9.5	9.3		7.22	8.9	9.29	9	10.07	15
+10	Saquon Barkley	RB	PHI	22.6	11.6	11		15.11	12.6	18.19	15.17	16.74	24
+11	CeeDee Lamb	WR	DAL	12	10.7	11.9		15	10.9	11.43	15.17	11.58	13
+12	Justin Jefferson	WR	MIN	14	12.2	13.5		11.67	11.3	17.3	15.42	12.42	17
+13	Kenneth Walker	RB	KC	17.5	19.9	14		13.89	13.6	4.46	15.25	17.56	25
+14	Chase Brown	RB	CIN	24	13.8	15.3		10.11	13.6	15.33	11.42	13.61	20
+15	De'Von Achane	RB	MIA	21.8	13.9	16		13.44	16.2		15.08	15.37	19
+16	Derrick Henry	RB	BAL	16.3	18.6	16.2		18.11	15.7	7.67	19.67	21.9	28
+17	Omarion Hampton	RB	LAC	26.9	15.4	18		12.44	16	25.9	17.25	14.92	29
+18	Ashton Jeanty	RB	LV	22.4	16.2	19.6		16.22	18.4	13.35	18.58	13.46	32
+19	Nico Collins	WR	HOU	38.6	24.3	21		21.11	21.5	39.47	26.17	24.15	41
+20	Drake London	WR	ATL	23.5	20.5	21.4		24.11	24.6	29.03	25.67	20.1	39
+21	Josh Allen	QB	BUF	11.5	20.1	21.4		36.33	36.6	5.98	27.25	30.08	1
+22	Brock Bowers	TE	LV	28	23.1	21.6		38	19.9	35.39	19.25	23.04	26
+23	George Pickens	WR	DAL	33.6	22	22.7		20.67	23	32.79	30.25	24.01	27
+24	A.J. Brown	WR	NE	41.6	17.9	25.4		57.89	18.4	65.03	43.58	23.14	31
+25	Kyren Williams	RB	LA	43.5	26.2	27.7		28.22	30.3	23.29	33.58	33.89	53
+26	Trey McBride	TE	ARI	20.9	25.1	29		25.22	29.8	20.74	17.83	26.22	14
+27	Chris Olave	WR	NO	24.9	30	29.3		21.44	25.5	16.12	25.5	26.48	46
+28	DeVonta Smith	WR	PHI	36.2	33.9	29.4		31.33	27.5	28.51	37.42	31.98	48
+29	Malik Nabers	WR	NYG	48.4	27.2	29.7		25.11	22.8	49.22	29.67	29.56	38
+30	Jeremiyah Love	RB	ARI	32.8	27.9	30.4		27.56	30.8	40.95	35.5	31.11	42
+31	Javonte Williams	RB	DAL	40.5	32.5	31.5		21.22	27.5	20.23	27.25	33.7	54
+32	Breece Hall	RB	NYJ	41.2	34.2	34		27.78	31.5	25.14	35.58	35	57
+33	Tee Higgins	WR	CIN	59.3	36.2	34.3		46.22	36.2	58.15	45.5	38.18	61
+34	Zay Flowers	WR	BAL	44.5	41	35.2		34.44	32.5	49.6	39	33.98	49
+35	Rashee Rice	WR	KC	37.8	29.4	37.9		33.33	29.5	41.62	34.25	28.97	58
+36	Lamar Jackson	QB	BAL	25.2	31.2	38.5		64.11	56.6	28.82	45.17	58.92	5
+37	Jaylen Waddle	WR	DEN	71.9	44.4	38.6		42.44	35.4	47.86	45.25	41.45	62
+38	Colston Loveland	TE	CHI	57.7	39.8	39.8		36.56	42.3	71.4	23.83	44.46	33
+39	Travis Etienne	RB	NO	64.1	41.8	41.4		30.44	37.3	47.27	33.08	40.91	59
+40	Tetairoa McMillan	WR	CAR	52.3	37.9	42.2		42.22	42	52.49	51.58	38.17	76
+41	Cam Skattebo	RB	NYG	54.5	40.6	42.7		44.89	47.4	33.64	48.67	47.84	69
+42	D'Andre Swift	RB	CHI	59.3	48.3	44.2		34.56	41.5	21.57	43.67	50.19	60
+43	Ladd McConkey	WR	LAC	66.1	34.5	45.1		37.56	33.6	50.18	43.75	37.61	50
+44	Garrett Wilson	WR	NYJ	39.4	45.9	45.4		37.89	38.8	40.07	42.75	37.56	64
+45	Emeka Egbuka	WR	TB	60.7	38.7	47		41	40.7	52.59	48.92	38.15	66
+46	Tyler Warren	TE	IND	54.5	48.9	47		56.11	60.6	65.08	37.5	58.57	30
+47	Drake Maye	QB	NE	62.5	47.3	48.8		102	67.2	87.16	81.33	62.61	11
+48	Joe Burrow	QB	CIN	58.1	51.5	51.1		70.22	67.3	44.86	57.92	58.41	12
+49	Bucky Irving	RB	TB	61.2	43.7	51.9		37.89	49.3	29.98	53.83	55.37	73
+50	David Montgomery	RB	HOU	83.1	46.4	52.6		44.11	45.6	35.74	49.5	50.52	71
+51	Jalen Hurts	QB	PHI	59.8	58.7	54		106.78	73.4	65.14	80.83	86.61	16
+52	Quinshon Judkins	RB	CLE	71.5	54.6	54.9		45	54.3	55.81	54.08	54.63	82
+53	Terry McLaurin	WR	WAS	85.7	55.6	56.2		58.33	53.4	87.49	63.58	50.36	89
+54	DJ Moore	WR	BUF	80.4	53	56.7		39.22	49.8	66.64	54.33	51.58	68
+55	Luther Burden	WR	CHI	103.9	55.9	57		41.78	43.5	78.94	48.33	45.03	77
+56	Jayden Daniels	QB	WAS	70.6	68.1	58		103.89	73.5	107.91	88.33	81.56	18
+57	Davante Adams	WR	LA	41.5	50.5	59.4		61.11	51.7	46.31	58.33	52.3	75
+58	Tucker Kraft	TE	GB	114.6	64.6	59.4		69.11	74.6	78.68	58.92	80.45	72
+59	Bhayshul Tuten	RB	JAC	82.4	62.6	62		48.89	50.1	49.33	55	59.61	80
+60	Jadarian Price	RB	SEA	101.9	60.7	62.6		48.44	54.9	50.48	61.5	65.52	81
+61	Sam LaPorta	TE	DET	82.2	57.4	62.8		86.44	89.2	57.27	65.75	94.72	92
+62	Jameson Williams	WR	DET	89.6	59.8	64.5		52.89	46.5	81.27	54.58	50.38	74
+63	Caleb Williams	QB	CHI	115.8	71	64.6		107.56	74	85.39	79.33	76.38	21
+64	Christian Watson	WR	GB	85.1	66.2	66.9		57.33	55.1	31.33	62.75	52.85	90
+65	Rome Odunze	WR	CHI	96.9	65	67.9		61.11	58.2	93.49	69.08	57.31	93
+66	Justin Herbert	QB	LAC	118.4	83.3	70.4		106.44	84.4	98.88	90.33	83.57	23
+67	TreVeyon Henderson	RB	NE	101.4	61.8	70.5		66.89	65.3	61.44	79.92	59.02	96
+68	Josh Jacobs	RB	GB	122.2	52.9	70.5		80.22	77		88.42	62.3	117
+69	Mike Evans	WR	SF	101.6	62.7	70.7		50.89	56.6	59.6	62	57.41	86
+70	Harold Fannin	TE	CLE	96.5	73.3	70.8		80.67	106.6	114.85	70.92	89.93	87
+71	Kyle Pitts	TE	ATL	100	67.1	72.6		95	99.6	135.17	69.75	84.88	78
+72	Dak Prescott	QB	DAL	78.9	76.3	73.1		102.89	81.6	73.33	85.08	85.58	22
+73	Parker Washington	WR	JAC	82.8	72	73.6		54	52.2	35.3	59	63.16	83
+74	Rhamondre Stevenson	RB	NE	109.3	78.1	74.1		54.22	61.3	67.6	62.58	74.42	79
+75	Jaylen Warren	RB	PIT	111.2	69.9	75.4		61.11	68.8	61.39	69.17	71.44	103
+76	Marvin Harrison	WR	ARI	113.4	76.3	78.9		68.89	63.6	131.41	75.33	66.78	106
+77	George Kittle	TE	SF	64.8	79.1	79.2		103.78	107.1	69.64	77.5	112.32	84
+78	Trevor Lawrence	QB	JAC	112.9	102.3	80.6		104.89	89.8	74.88	97.75	86.29	34
+79	Carnell Tate	WR	TEN	108.4	69.4	83.7		77.22	64.9	125.88	82.58	66.54	95
+80	Brian Thomas	WR	JAC	136.6	74.5	84.4		77.67	66.4	117.96	93.08	71.97	113
+81	DK Metcalf	WR	PIT	107.5	75.2	84.7		77	73	84.15	84.17	74.43	112
+82	MarShawn Lloyd	RB	GB	133	137.5	84.9		71.33	85.4	101.83	85.17	159.93	111
+83	Tony Pollard	RB	TEN	117.4	85	87.1		74	80.6	100.07	75.42	81.22	105
+84	Los Angeles Rams	DST	LA	111	83.3	87.5		171.89			221.08	153.22	
+85	Rico Dowdle	RB	PIT	134.8	86.9	87.9		65.78	78.3	118.21	84.33	89.97	94
+86	Brandon Aubrey	K	DAL	74.3	90.2	89		136.67			201.75		
+87	Jonathon Brooks	RB	CAR	132	97.7	89.9		70.89	78.2	145.21	81.17	89.74	109
+88	Chuba Hubbard	RB	CAR	97.7	81	90.8		84.56	101.3	35.21	100	91.5	108
+89	Chris Godwin	WR	TB	142.5	92.7	93.4		65.44	76.1	92.89	78.42	82.44	110
+90	J.K. Dobbins	RB	DEN	136.7	90.4	94.3		85	99.4	84.66	96.92	98.9	129
+91	Dalton Kincaid	TE	BUF	98.8	88.3	94.4		119.33	116.6	40.18	90.58	118.91	107
+92	Travis Kelce	TE	KC	77.4	89.9	94.8		117.33	124.9	64.28	84.42	122.43	85
+93	Jaxson Dart	QB	NYG	115.2	97.3	95.4		133.44	111.2		112.5	108.3	45
+94	Houston Texans	DST	HOU	86.3	95.2	95.8		130.44			207.25	146.34	
+95	Brock Purdy	QB	SF	78.3	122.7	96.4		114.56	105.5	61.2	93.42	104.37	35
+96	Alec Pierce	WR	IND	136.9	96.5	98.3		92.56	91.5	143.52	94	84.1	127
+97	Bo Nix	QB	DEN	130.7	116.8	98.4		134.11	106.3	126.04	112.75	112.12	36
+98	Matthew Stafford	QB	LA	106.8	94.9	99.1		152.89	114.4	108.73	125.17	101.71	43
+99	Blake Corum	RB	LA	142.5	100.6	99.9		83.89	83.4	89.23	94.17	91.03	102
+100	Michael Wilson	WR	ARI	125.3	87.2	101.1		69.89	87.5	95.87	95	81.68	128
+101	Josh Downs	WR	IND	136.2	113.9	103.2		107	88.6	78.35	110.25	97.12	120
+102	Dallas Goedert	TE	PHI	137.4	118.3	103.3		123.67	129	125.19	88.33	127.12	101
+103	Jacory Croskey-Merritt	RB	WAS	148.8	115.3	104.6		91.89	97.9	99.56	105.92	115.64	123
+104	Denver Broncos	DST	DEN	104.7	114.1	104.7		167.89			223.33	166.05	
+105	Patrick Mahomes	QB	KC	70.9	110.5	104.9		148.44	101.8	52.46	115.17	113.17	37
+106	Quentin Johnston	WR	LAC	152.1	111.2	105.2		79.44	67.7	138.26	81.33	81.98	116
+107	Stefon Diggs	WR	WAS	109.3	104.7	107.4		101.44	97.2	78.32	111.67	115.65	125
+108	Isaiah Likely	TE	NYG	109.5	105	107.8		92.33	124.7	72.52	79.42	120.81	100
+109	Jordyn Tyson	WR	NO	169.1	117.8	107.8		136.22	121.2	163.49	149	106.55	183
+110	De'Zhaun Stribling	WR	SF	157.5	138.6	108.3		135.89	95.2	189.88	128.67	155.65	124
+111	Courtland Sutton	WR	DEN	117.8	80.5	109.2		81.44	82.6	115.63	100.17	74.62	91
+112	Seattle Seahawks	DST	SEA	83.1	103	109.4		149			215.42	162.43	
+113	Jared Goff	QB	DET	131.4	131.5	110.5		134.33	111.9	84.28	114.75	105.94	40
+114	Jordan Mason	RB	MIN	163.2	109	110.6		77.78	91.4	145.27	95.08	104.05	121
+115	RJ Harvey	RB	DEN	145.7	82.5	112		76.78	92.3	103.19	97.33	84.48	122
+116	Jayden Reed	WR	GB	155.2	107.5	113		97	77.2	160.3	105.75	100.43	132
+117	Kyle Monangai	RB	CHI	136.4	108.4	113.7		103.11	115.6	88.07	114.33	106.35	130
+118	Mark Andrews	TE	BAL	137.7	125.1	113.7		139	137.1	101.9	106.42	139.11	134
+119	Kyler Murray	QB	MIN	146.9	152.5	113.9		146.89	116.6	130.04	127.42	128.35	47
+120	Aaron Rodgers	QB	PIT	169.2	228.8	113.9			185	188.9	264	217.37	97
+121	Bryce Young	QB	CAR	138.3	226.3	114.8		230	167.7	117.44	235.5	200.74	67
+122	Jordan Addison	WR	MIN	139.4	101.6	115.1		94.78	89.1	122.59	121.83	104.84	133
+123	Ricky Pearsall	WR	SF	169.9	244.4	115.1						212.1	
+124	Brian Robinson	RB	ATL	165.4	170.7	115.9		150.11	176.3	170.12	176.08	180.43	191
+125	Fernando Mendoza	QB	LV	168.7	195.6	116.5			198	218.91	275.5	225.31	104
+126	Jake Ferguson	TE	DAL	130.8	99.7	117.8		133.78	137.6	128.36	104.67	124.88	115
+127	Cooper Kupp	WR	SEA	166.9	197	118.9		221	210	214.6	235	239.02	195
+128	Ka'imi Fairbairn	K	HOU	137.1	128.1	119.2		187			230.75		
+129	Juwan Johnson	TE	NO	150.9	174.2	119.7		124.11	138.2	107.42	99.67	146.59	114
+130	Jordan Love	QB	GB	157.8	158.3	120.4		159.33	115.7	111.74	131.92	128.51	52
+131	Makai Lemon	WR	PHI	150.6	93.2	120.5		118.78	86.2	154.47	129.5	102.51	136
+132	Kenneth Gainwell	RB	TB	125.8	111.6	121.4		87.11	110.5	116.55	91.75	90.96	99
+133	Sam Darnold	QB	SEA	159.7	160.4	121.8		246	144.5	150.1	182.83	159.43	44
+134	Cam Ward	QB	TEN	169.1	229.8	121.8		232.6	163.3	183.34	243.42	181.59	70
+135	KC Concepcion	WR	CLE	160.7	120.3	122		99.44	105.1	123.68	112.17	115.92	138
+136	Ray Davis	RB	BUF	169.1	223.4	122		154.33	186.9	205.03	168.58	195.48	185
+137	Michael Pittman	WR	PIT	117.2	106.3	122.1		90.67	104.6	137.18	100.17	87.35	119
+138	Jason Myers	K	SEA	110.4	124.9	122.6		212.89			246.17		
+139	Isaac TeSlaa	WR	DET	169.5	226.5	122.6		221.25	208.3	221.24	301.5	200.02	232
+140	Pat Freiermuth	TE	PIT	168.4	239.9	122.7		226.67	194	165.22	185	241.59	170
+141	David Njoku	TE	LAC	170	219.7	122.7		222.25	213.4	217.29	274.08	251.61	207
+142	Dontayvion Wicks	WR	PHI	161.3		122.8		158.11	155.7	100.76	179.83	197.92	192
+143	Deebo Samuel	WR	SF	134.3	130.6	123.1		96.11	131.9	84.62	108.5	143.62	139
+144	Matthew Golden	WR	GB	121.8	126	123.3		114.22	95.8	49.89	118.83	111.65	137
+145	Cincinnati Bengals	DST	CIN	161.9	241.2	123.3					345.17	270.92	
+146	Aaron Jones	RB	MIN	126.6	127.9	123.4		112.78	127.9	66.72	116.33	131.58	145
+147	San Francisco 49ers	DST	SF	157	213	123.5		216.86			254.92	246.37	
+148	Travis Hunter	WR	JAC	157.7	169	123.8		232.33	182.3	229.57	276.75	216.21	223
+149	AJ Barner	TE	SEA	167.9	185.7	124		238	172.9	201.14	175.75	206.53	150
+150	Chicago Bears	DST	CHI	169.1	216.7	124		241.25			339.08	229.59	
+151	Isiah Pacheco	RB	DET	166.6	190.9	124.2		203.8	214.7	214.39	292.5	188.42	219
+152	Mike Washington	RB	LV	169	139.6	124.3		106.44	132.3	175.09	130.33	160.3	158
+153	Malik Willis	QB	MIA	168.9	206	124.3		166.44	134.5	167.33	145	149.32	56
+154	Philadelphia Eagles	DST	PHI	140.4	123.2	124.3		181			234.83	186.74	
+155	Cameron Dicker	K	LAC	113	118.7	124.6		175.78			238.17		
+156	Emmett Johnson	RB	KC	168.1	207.9	124.6		132.56	157.9	137.37	150.17	164.8	177
+157	Braelon Allen	RB	NYJ	168.9	209.5	124.6		153	183.6	180.07	165.67	195.61	179
+158	Dalton Schultz	TE	HOU	155.1	181.7	124.7		170.56	158.9	91.51	134.92	181.27	118
+159	Alvin Kamara	RB	NO	160.1	166.2	124.7		144.44	202.4	119.15	175.92	184.03	184
+160	Keenan Allen	WR	IND	167	200.1	124.7		168.78	155.7	150.09	177.08	223.94	163
+161	Baker Mayfield	QB	TB	160.6	143.6	124.9		159.11	124	142.62	130.58	124.9	55
+162	C.J. Stroud	QB	HOU	164.7	198.2	125.1		214.86	149.2	134.47	193.42	171.27	65
+163	Tyreek Hill	WR	Free Agent	169.3	225.2	125.2		228	214.6	217.19		264.68	
+164	Terrance Ferguson	TE	LA	165.7	205	125.3		210.13	150.2	141.46	148.33	195.44	148
+165	Denzel Boston	WR	CLE	149.4	171.7	125.4		164.56	148.7	86.01	158	153.82	167
+166	New York Giants	DST	NYG	169.1	238.6	125.4		235.5			343.75	249.26	
+167	Kayshon Boutte	WR	HOU	170.1	201.4	125.7		153.11	160.2	161.49	175.33	193.71	169
+168	Rachaad White	RB	WAS	138.3	139.3	125.9		99.78	120.6	123.67	116.58	112.24	131
+169	Jake Elliott	K	PHI	167.3	214.9	126					341.33		
+170	Nick Folk	K	ATL	169	285.5	126.1					344.92		
+171	Ja'Kobi Lane	WR	BAL	169.4	159.7	126.3		136.67	144.9	189.16	153.58	211.95	165
+172	Chig Okonkwo	TE	WAS	169.7	188.9	126.5		161.89	151.6	203.21	135.33	166.34	149
+173	Oronde Gadsden	TE	LAC	170	146.6	126.5		214.25	206.3	137.82	194.33	179.67	200
+174	Tre Tucker	WR	LV	163.2	204.8	126.7		142.56	145.1	125.71	158.17	158.29	171
+175	Daniel Jones	QB	IND	166.3	203	126.8		199.88	143.1	176.81	155.83	166.68	63
+176	T.J. Hockenson	TE	MIN	162.4	163.2	127		175.33	168.5	149.35	145.58	192.68	154
+177	Buffalo Bills	DST	BUF	165.9	215.6	127.1		223.2			282.58	239.98	
+178	Jalen Nailor	WR	LV	169.8	186.8	127.2		165.22	164.4	190.46	200.5	167.36	188
+179	Kaelon Black	RB	SF	168.4	174.2	127.3		103.44	166.8	123.76	128.83	201.43	160
+180	Hunter Henry	TE	NE	160.7	141.4	127.3		189.67	154.1	140.92	139.92	170.03	142
+181	Tyler Shough	QB	NO	121.3	178.3	127.4		165.44	129.4	98.87	135.67	130.79	51
+182	Harrison Butker	K	KC	134.2	162.5	127.4		232.2			306.33		
+183	Rashid Shaheed	WR	SEA	163.2	150.5	127.6		168.56	133.8	173.07	163.42	139.42	164
+184	Jonah Coleman	RB	DEN	166.1	165.1	127.7		111.11	142.2	141.43	138.25	142.88	155
+185	Jalen Coker	WR	CAR	121.7	146.7	127.9		130.11	127.1	58.15	143.92	126.22	159
+186	Tank Bigsby	RB	PHI	168.4	180	127.9		140.89	154.2	161.66	154.83	169.74	176
+187	Xavier Worthy	WR	KC	139.2	134.8	128.1		124	109.6	114.49	127.42	120.57	143
+188	Tyler Allgeier	RB	ARI	168.6	145.1	129.2		112.33	139.9	138.48	138.25	133.93	147
+189	Khalil Shakir	WR	BUF	142.9	144.9	129.5		153.56	132.7	137.08	149.42	127.33	156
+190	Kansas City Chiefs	DST	KC	152.9	222.6	129.5		232			339.25	241.01	
+191	Brenton Strange	TE	JAC	168.7	160.9	129.6		172.63	153.1	167.73	122.33	158.43	135
+192	Kenyon Sadiq	TE	NYJ	163.3	167.9	129.7		189.33	176.9	148.6	155.92	191.92	168
+193	Cleveland Browns	DST	CLE	158.8	266.6	129.7		243			342.67	233.55	
+194	Greg Dulcich	TE	MIA	170.2	229.7	129.9		206.71	190.7	220.74	162.75	217.24	161
+195	Tyrone Tracy	RB	NYG	169.8	183.6	130.1		159	198.1	212.48	201.08	154.72	202
+196	Trey Smack	K	GB	166.7	194.2	130.1		226			329.67		
+197	Chris Rodriguez	RB	JAC	168.7	142.3	130.3		112.67	121.5	165.73	130.75	137.14	141
+198	Tyler Bass	K	BUF	167.3	299	130.4					332.5		
+199	Wan'Dale Robinson	WR	TEN	129.3	121.4	130.5		81.89	118	140.78	115.33	96.21	140
+200	Jo'quavioius Marks	RB	HOU	160.2	149.3	130.5		108.22	136.2	140.38	131.08	139.24	152
+201	Chris Boswell	K	PIT	165.7	153.8	130.7		233.67			320.17		
+202	Harrison Mevis	K	LA	139.2	156.1	130.9		233			292.17		
+203	Zach Charbonnet	RB	SEA	162.5	151.2	131.1		129.89	164.1	155.13	154.17	156.15	182
+204	Keaton Mitchell	RB	LAC	169.5	184.6	131.1		130.56	138.4	183.37	143	146.95	162
+205	Cam Little	K	JAC	139.4	132.6	131.1		190.11			248.83		
+206	Jakobi Meyers	WR	JAC	136.5	129.8	131.4		120.22	124.9	120.97	136.67	106.44	153
+207	Tyjae Spears	RB	TEN	161	164	131.5		127.44	154	153.41	136.08	156.87	146
+208	Romeo Doubs	WR	NE	155.4	132.4	131.8		123.56	115.6	108.62	140.17	118.09	144
+209	New England Patriots	DST	NE	147	136.8	132.5		217			253.08	190.58	
+210	Jayden Higgins	WR	HOU	169.9	226.8	132.6						188.74	229
+211	Minnesota Vikings	DST	MIN	150.6	155.7	132.7		216.86			252.58	199.77	
+212	Spencer Shrader	K	IND	168	378	132.9		246			300.5		
+213	Green Bay Packers	DST	GB	168.8	202.9	134.4		224			321.33	237.57	
+214	Baltimore Ravens	DST	BAL	124.8	135.9	135.2		202.89			252.75	205.37	
+215	Detroit Lions	DST	DET	160.4	167.3	135.8		223			271.92	236.21	
+216	Dallas Cowboys	DST	DAL	168.1	195.6	136		225			308.08	252.18	
+217	Wil Lutz	K	DEN	169.4	253.3	136.2		238.67			340.25		
+218	Jake Bates	K	DET	159.6	148.9	137.2		215			257.83		
+219	Chase McLaughlin	K	TB	162	216.6	137.3		231			277.83		
+220	Pittsburgh Steelers	DST	PIT	113.1	153.4	137.6		201.67			243.75	194.96	
+221	Jacksonville Jaguars	DST	JAC	166.8	157.3	138.5		204.44			246.17	192.16	
+222	Tyler Loop	K	BAL	159	181.2	139.1		232.17			267.5		
+223	Los Angeles Chargers	DST	LAC	166.2	173.3	139.4		206.56			235.33	198.25	
+224	Andres Borregales	K	NE	170	191.9	141.3		245			341.08		
+225	Evan McPherson	K	CIN	153.1	179.6	141.5		227			266.5		
+226	Eddy Pineiro	K	SF	146.9	188.8	142.2		203.5			255.33		
+227	Will Reichard	K	MIN	164.2	172.9	142.7		223.14			263		
+228	Cairo Santos	K	CHI	167.5	223.5	143.9		231.2			311.08		
+229	Justin Tucker	K	Free Agent	169									
+230	Luke Schoonmaker	TE	DAL	169.8									
+231	Chris Moore	WR	BAL	169.8									
+232	Brevyn Spann-Ford	TE	DAL	169.8									
+233	DJ Herman	FB	MIA	169.8									
+234	Jordan Travis	QB	NYJ	169.9									
+235	Ronnie Rivers	RB	LA	169.9									
+236	Adam Prentice	FB	DEN	169.9									
+237	Reggie Gilliam	FB	NE	169.9									
+238	Julius Chestnut	RB	TEN	169.9									
+239	Kameron Johnson	WR	TB	169.9									
+240	Lew Nichols	RB	PIT	169.9									
+241	LaJohntay Wester	WR	BAL	169.9									
+242	Max Brosmer	QB	MIN	169.9									
+243	John Parker Romo	K	Free Agent	169.9									
+244	Zane Gonzalez	K	Free Agent	169.9									
+245	Anthony Smith	WR	DAL	169.9									
+246	Patrick Ricard	FB	NYG	169.9									
+247	Brady Cook	QB	MIA	169.9									
+248	CJ Williams	WR	JAC	169.9									
+249	C.J. Ham	FB	MIN	169.9									
+250	Emmanuel Henderson	WR	SEA	169.9									
+251	Dillon Bell	WR	MIN	169.9									
+252	Ben VanSumeren	FB	KC	169.9									
+253	Kendric Pryor	WR	Free Agent	170									
+254	Troy Hairston	FB	Free Agent	170									
+255	Anthony Gould	WR	IND	170									
+256	Tanner Brown	K	Free Agent	170									
+257	Zach Wilson	QB	NO	170									
+258	Nick Muse	TE	ATL	170									
+259	Tahj Washington	WR	Free Agent	170									
+260	Aaron Shampklin	RB	Free Agent	170									
+261	Ray-Ray McCloud	WR	Free Agent	170									
+262	Peyton Hendershot	TE	Free Agent	170									
+263	Maurice Alexander	WR	Free Agent	170									
+264	Zaire Mitchell-Paden	TE	HOU	170									
+265	Tyreik McAllister	WR	Free Agent	170									
+266	Michael Bandy	WR	DEN	170									
+267	Bryce Ford-Wheaton	WR	Free Agent	170									
+268	Jakob Johnson	FB	Free Agent	170									
+269	Brandon Powell	WR	Free Agent	170									
+270	River Cracraft	WR	Free Agent	170									
+271	Jonathan Ward	RB	BAL	170									
+272	Moliki Matavao	TE	NO	170									
+273	Antonio Gibson	RB	Free Agent	170									
+274	Teagan Quitoriano	TE	ARI	170									
+275	Brandin Cooks	WR	SF	170									
+276	Tyler Scott	WR	LV	170									
+277	Kaden Davis	WR	CHI	170									
+278	Shane Zylstra	TE	Free Agent	170									
+279	Stone Smartt	TE	NO	170									
+280	Jaren Hall	QB	Free Agent	170									
+281	Jamaal Williams	RB	Free Agent	170									
+282	Tucker Fisk	TE	Free Agent	170									
+283	Laviska Shenault	WR	Free Agent	170									
+284	Ainias Smith	WR	Free Agent	170									
+285	Steven Sims	WR	Free Agent	170									
+286	Desmond Ridder	QB	Free Agent	170									
+287	Anthony Brown	CB	Free Agent	170									
+288	Gunner Olszewski	WR	NYG	170									
+289	Hendon Hooker	QB	TEN	170									
+290	Thomas Odukoya	TE	KC	170									
+291	Michael Carter	DB	PHI	170									
+292	Kevin Austin	WR	NO	170									
+293	Tyler Lockett	WR	Free Agent	170									
+294	Tanner Conner	TE	NE	170									
+295	Sincere McCormick	RB	SF	170									
+296	Behren Morton	QB	NE	170									
+297	Johnny Wilson	WR	PHI	170									
+298	Zack Kuntz	TE	Free Agent	170									
+299	Rakim Jarrett	WR	Free Agent	170									
+300	Lucas Havrisik	K	Free Agent	170									
+301	Zach Evans	RB	NYJ	170									
+302	Irvin Charles	WR	SEA	170									
+303	Collin Johnson	WR	LV	170									
+304	Trey Palmer	WR	NO	170									
+305	Mitchell Wilcox	TE	Free Agent	170									
+306	Drew Ogletree	TE	IND	170									
+307	Cole Payton	QB	PHI	170									
+308	Chris Oladokun	QB	Free Agent	170									
+309	Ben Yurosek	TE	MIN	170									
+310	Ko Kieft	TE	TB	170									
+311	Scott Matlock	FB	LAC	170									
+312	John Ross	WR	Free Agent	170									
+313	Robbie Chosen	WR	Free Agent	170									
+314	Evan Hull	RB	ARI	170									
+315	Britain Covey	WR	PHI	170									
+316	Derius Davis	WR	LAC	170									
+317	Feleipe Franks	TE	CAR	170									
+318	James Proche	WR	Free Agent	170									
+319	Raheem Blackshear	RB	Free Agent	170									
+320	Tony Brown	DB	Free Agent	170									
+321	Colson Yankoff	TE	WAS	170									
+322	Quez Watkins	WR	Free Agent	170									
+323	Bailey Zappe	QB	Free Agent	170									
+324	Nelson Agholor	WR	Free Agent	170									
+325	Skylar Thompson	QB	BAL	170									
+326	Deuce Vaughn	RB	Free Agent	170									
+327	James Mitchell	TE	DAL	170									
+328	Lucas Krull	TE	DEN	170									
+329	KhaDarel Hodge	WR	SF	170									
+330	Charlie Jones	WR	NYG	170									
+331	Dameon Pierce	RB	PHI	170									
+332	Jaheim Bell	TE	Free Agent	170									
+333	Cody Schrader	RB	DEN	170									
+334	DeAndre Carter	WR	Free Agent	170									
+335	Jalen Cropper	WR	NO	170									
+336	Ty Chandler	RB	NO	170									
+337	Brittain Brown	RB	CHI	170									
+338	Nick Nash	WR	Free Agent	170									
+339	Dee Eskridge	WR	Free Agent	170									
+340	Reggie Virgil	WR	ARI	170									
+341	Jack Endries	TE	CIN	170									
+342	Zack Moss	RB	Free Agent	170									
+343	Dennis Houston	WR	Free Agent	170									
+344	Donald Parham	TE	Free Agent	170									
+345	Malik Washington	WR	MIA	168.7	176.9			181.89	175.7	138.82	188.58	185.36	190
+346	Adonai Mitchell	WR	NYJ	167	231			168.78	163.9	130.2	184.42	184.28	193
+347	Dylan Sampson	RB	CLE	170.3	208.7			158.44	167.6	209.54	163	160.93	157
+348	Chris Bell	WR	MIA	170	240.9			146.44	172.4	176.95	163.5	234.78	201
+349	Jalen McMillan	WR	TB	166.2	210			197.44	165.4	207.59	198.92	162.53	180
+350	Tre Harris	WR	LAC	170.4	230.5			175.56	160.7	208.22	203	172.93	215
+351	Caleb Douglas	WR	MIA	169.7	199			185.22	180.2	163.81	194.17	229.37	194
+352	Devaughn Vele	WR	NO	162.4	239.8			192.11	186.8	94.36	208.67	247.06	216
+353	Malachi Fields	WR	NYG	169.7	218			163.78	180.4	193.37	196.83	218.95	213
+354	Ryan Flournoy	WR	DAL	170	230.7			194.44	172	172.78	222.08	185.99	196
+355	Nate Boerkircher	TE	JAC	169.9					216				
+356	Tanner Koziol	TE	JAC	169.9					216				
+357	Will Kacmarek	TE	MIA	170					216				
+358	Marlin Klein	TE	HOU	170					216				
+359	Taylen Green	QB	CLE	170					216				
+360	Cyrus Allen	WR	KC	169.9	177.6			189.22		224.69	185.17	222.92	220
+361	Pat Bryant	WR	DEN	170.4	227.2			177.44	173.6	183.78	213.42	222.76	199
+362	Justice Hill	RB	BAL	169.2				190.67	212	173.93	187.83	239.47	174
+363	Jerry Jeudy	WR	CLE	168.8	192.7			201.22	200.1	224.34	198	187.67	181
+364	Michael Mayer	TE	LV	169.6				173.56	214.6	173.5	183.25	269.93	172
+365	Omar Cooper	WR	NYJ	169.9	193.3			197.89	180.7	213.32	246.33	195	209
+366	Jauan Jennings	WR	MIN	169.9	212.3			196.78	185.4	207.9	261.75	172.52	226
+367	Cade Otton	TE	TB	170.2	233.1			211.2	187.6	186.78	183.17	236.67	166
+368	John FitzPatrick	TE	CLE	170	232.6								
+369	Kimani Vidal	RB	LAC	170.1	237.8			181.44	205.6	225.24	199.5	197.85	221
+370	George Holani	RB	SEA	169.9				190	209.1	210.45	216.08	222.23	236
+371	Anthony Miller	WR	Free Agent	170	237								
+372	Kaleb Johnson	RB	GB	169.9	220.8			186.44	199.7	160.67	225.25	261.98	217
+373	Najee Harris	RB	NYG	169.1	221.2			183.67	195.7	214.44	195.42	246.25	197
+374	Tony Jones	RB	Free Agent	170	241								
+375	Malachi Corley	WR	CLE	169.9	242								
+376	C.J. Uzomah	TE	Free Agent	170	242								
+377	Kalif Raymond	WR	CHI	169.8					215.8	164.89		275.26	
+378	Jelani Woods	TE	NYJ	169.9	243								
+379	Gunnar Helm	TE	TEN	169.7	233.1			206.75	199	210.16	199.42	227.45	186
+380	Coleman Owen	WR	Free Agent	169.9	244								
+381	Seth McGowan	RB	IND	169.9				184	212.2	218.8	201.58	255.59	206
+382	Emanuel Wilson	RB	SEA	169.6	250.3				216	162.77		242.57	
+383	Jacoby Brissett	QB	ARI	169.8	243			227	194.8	175.15	246	203.65	98
+384	Ramel Keyton	WR	Free Agent	170	247								
+385	Samaje Perine	RB	CIN	169.5				215.38	208.9	199.16	205.33	257.82	187
+386	Nicholas Singleton	RB	TEN	170.1	227			196.22	212.1	210.58	237.92	212.71	231
+387	Rashod Bateman	WR	BAL	167	232.7			211.75	209.7	111.07	280.75	259.17	240
+388	Dylan Drummond	WR	ATL	170	251								
+389	Darren Waller	TE	CAR	168.5					208	172.63	230.25	273.33	198
+390	Geno Smith	QB	NYJ	169.2				243.5	186.8	190.4	253.25	221.76	88
+391	Marcus Mariota	QB	WAS	169.8					216	179.44		278.28	
+392	Joshua Palmer	WR	BUF	169.6					215.8	182.82		276.43	
+393	Malik Davis	RB	DAL	169.8					183.2		242.33	250.11	189
+394	Ted Hurst	WR	TB	170.1	239.6			206.88	193.5	212.02	228.42	245.24	234
+395	Devin Singletary	RB	NYG	169.9					216	194.93		281.09	
+396	Jalen Virgil	WR	Free Agent	170	261								
+397	Deonte Harty	WR	Free Agent	170	261								
+398	Robert Lewis	WR	MIN						216				
+399	Emari Demercado	RB	DAL	169.7				178.56	216	216.82	254.42	262.49	
+400	MyCole Pruitt	TE	PIT	170	263								
+401	Zach Ertz	TE	PHI	169.5					215.9	205.95		275.31	
+402	Calvin Ridley	WR	TEN	170.3	253.2			206.29	197.9	217.23	237.25	235.56	204
+403	Evan Engram	TE	DEN	169.9				229	212	197.89	231.33	261.68	175
+404	Kaytron Allen	RB	WAS	170	239.1			201	214.9	227.86	257.5	209.63	
+405	Chris Brooks	RB	GB	169.9				207	214.9	204.33	247.67	259.06	218
+406	Andrei Iosivas	WR	CIN	169.9					215.3	205.49		278.82	235
+407	Jaylin Noel	WR	HOU	169.9	213.7			219.33	203.3	183.12	275.67	257.25	228
+408	Jaylen Wright	RB	MIA	169.8	247.9			203.56	215.2	221.84	227.92	238.24	
+409	Kirk Cousins	QB	LV	167.8					213.6	167.33	284.58	255.78	126
+410	Deshaun Watson	QB	CLE	169					215.2	156.21	288.08	262.55	173
+411	Demond Claiborne	RB	MIN	170	242			198.25	215.2	198.62	279.17	228.05	
+412	Carson Wentz	QB	MIN	169.8					216	216.22		273.33	
+413	Charlie Smyth	K	NO	169.7	269								
+414	Kyle Juszczyk	FB	SF	169.5					216			273.3	
+415	Drew Sample	TE	CIN	169.9					216			273.04	
+416	Dylan Laube	RB	LV	170					216			272.94	
+417	Josh Oliver	TE	MIN	169.9					216			273.06	
+418	Sam Roush	TE	CHI	169.9					216			273.07	
+419	Nick Chubb	RB	Free Agent	169.8					216			273.18	
+420	Josh Cameron	WR	JAC	169.9					216			273.08	
+421	Mitchell Evans	TE	CAR	169.9					216			273.11	
+422	Kyle McCord	QB	MIA	170					216			273.02	
+423	Jalen Milroe	QB	SEA	169.9					216			273.13	
+424	Jaylin Lane	WR	WAS	169.9					216			273.19	
+425	Jordan Watkins	WR	SF	169.9					216			273.21	
+426	Jimmy Horn	WR	CLE	169.9					216			273.22	
+427	Jacob Cowing	WR	SF	169.9					216			273.28	
+428	KeAndre Lambert-Smith	WR	LAC	170					216			273.2	
+429	Isaiah Williams	WR	NYJ	169.9					216			273.34	
+430	Deion Burks	WR	IND	170					216			273.24	
+431	Efton Chism	WR	NE	169.9					216			273.35	
+432	Ashton Dulin	WR	IND	170					216			273.26	
+433	Konata Mumpfield	WR	LA	169.9					216			273.42	
+434	Elijah Higgins	TE	ARI	169.9					216			273.45	
+435	Noah Fant	TE	NO	169.9					216			273.45	
+436	Dont'e Thornton	WR	LV	169.9					216			273.46	
+437	Dyami Brown	WR	WAS	170					216			273.37	
+438	Kenny Pickett	QB	CAR	169.9					216			273.68	
+439	John Metchie	WR	CAR	169.9					216			273.75	
+440	CJ Daniels	WR	LA	169.9					216			273.78	
+441	Greg Dortch	WR	BUF	170					216			273.72	
+442	Stetson Bennett	QB	LA	169.9					216			273.82	
+443	Sam Howell	QB	DAL	169.9					216			273.84	
+444	Rasheen Ali	RB	BAL	170					216			273.91	
+445	Savion Williams	WR	GB	170					216			273.99	
+446	Carlos Washington	RB	MIA	170	270								
+447	Ben Sinnott	TE	WAS	170					216			274.01	
+448	Daniel Bellinger	TE	TEN	170					216			274.04	
+449	Spencer Rattler	QB	NO	170					216			274.11	
+450	Cade Klubnik	QB	NYJ	170					216			274.16	
+451	Tommy Tremble	TE	CAR	169.8					216			274.37	
+452	Jordan Whittington	WR	LA	169.9					216			274.37	
+453	Jarrett Stidham	QB	DEN	170					216			274.38	
+454	Xavier Legette	WR	CAR	169.8					215.8	211.71		283.7	
+455	Trey Lance	QB	LAC	170					216			274.78	
+456	Joe Milton	QB	DAL	169.9					216			275.03	
+457	Davis Mills	QB	HOU	170					216			274.93	
+458	Justin Joly	TE	MIA	170					216			275.11	
+459	Tyler Huntley	QB	BAL	169.9					216			276.62	
+460	Oscar Delp	TE	NO	169.9					216			277.59	
+461	Philip Rivers	QB	Free Agent	169.3								273.19	
+462	Isaiah Bond	WR	CLE	169.9					216			277.93	
+463	Ja'Tavion Sanders	TE	CAR	170					216			278.05	
+464	Israel Abanikanda	RB	DAL	169.9								272.88	
+465	Lil'Jordan Humphrey	WR	DEN	169.8								273.03	
+466	Nikko Remigio	WR	KC	169.9								272.97	
+467	DeAndre Hopkins	WR	Free Agent	169.9								273.01	
+468	JuJu Smith-Schuster	WR	Free Agent	169.9								273.02	
+469	Will Levis	QB	NYJ	169.9								273.03	
+470	Jeremy Ruckert	TE	NYJ	169.9								273.04	
+471	Albert Okwuegbunam	TE	Free Agent	170								272.96	
+472	Jalin Hyatt	WR	NYG	170								272.97	
+473	Jake Bobo	WR	SEA	169.9								273.07	
+474	Dillon Gabriel	QB	CLE	170								273	
+475	Tanner Hudson	TE	CIN	170								273.02	
+476	Dare Ogunbowale	RB	HOU	170								273.02	
+477	Isaiah Hodgins	WR	PIT	170								273.02	
+478	Devin Duvernay	WR	ARI	170								273.03	
+479	Hassan Haskins	RB	Free Agent	170								273.03	
+480	Tyler Badie	RB	DEN	170								273.03	
+481	Mitchell Tinsley	WR	CIN	170								273.04	
+482	Derek Carr	QB	NO	170								273.04	
+483	Devontez Walker	WR	BAL	169.8					216	225.36		274.92	
+484	Raheem Mostert	RB	Free Agent	170								273.04	
+485	Jeremy McNichols	RB	WAS	170								273.04	
+486	Simi Fehoko	WR	ARI	170								273.04	
+487	John Bates	TE	WAS	170								273.04	
+488	Tanner McKee	QB	PHI	169.9								273.15	
+489	Darius Cooper	WR	PHI	169.8								273.26	
+490	Kaden Wetjen	WR	PIT	169.9								273.17	
+491	Haynes King	QB	CAR	169.9								273.17	
+492	Cade Stover	TE	HOU	170								273.08	
+493	Theo Wease	WR	LAC	170								273.09	
+494	Jaleel McLaughlin	RB	CLE	169.9								273.22	
+495	Kene Nwangwu	RB	NYJ	170.1								273.04	
+496	Riley Leonard	QB	IND	170								273.16	
+497	Jack Strand	QB	ATL	170								273.16	
+498	Lan Larison	RB	NE	170								273.25	
+499	Joe Mixon	RB	Free Agent	169.9	227.3				216			273.31	
+500	Damien Martinez	RB	Free Agent	170								273.31	
+501	Mason Rudolph	QB	PIT	170								273.31	
+502	Jahdae Walker	WR	CHI	169.9								273.42	
+503	Teddy Bridgewater	QB	DET	169.9								273.44	
+504	Mitchell Trubisky	QB	TEN	170								273.35	238
+505	Jam Miller	RB	Free Agent	170.1								273.3	
+506	Luke Musgrave	TE	GB	170								273.42	
+507	Tank Dell	WR	HOU	166.1	187.9			230.33	213.5	216.14	304.25	233.87	
+508	Jawhar Jordan	RB	HOU	170								273.55	
+509	Will Howard	QB	PIT	169.9								273.77	
+510	Quinn Ewers	QB	JAC	170								273.71	
+511	Andy Dalton	QB	PHI	170								273.79	
+512	Jake Browning	QB	Free Agent	170								273.89	
+513	Colton Dowell	WR	Free Agent	170	274								
+514	Jalen Royals	WR	KC	169.7								274.31	
+515	Austin Ekeler	RB	WAS	170								274.07	
+516	Tommy DeVito	QB	NE	169.9								274.48	
+517	Nick Westbrook-Ikhine	WR	IND	170					216	228.71		274.29	
+518	Raheim Sanders	RB	CLE	169.9						223.58		273.3	
+519	Brandon Aiyuk	WR	SF	169.9	251.4				215.9			253.99	
+520	Calvin Austin	WR	NYG	170								275.62	
+521	Sione Vaki	RB	DET	169.9				232	215.9	221.88		274.58	
+522	Devin Neal	RB	MIN	170	211.9				216	239		277.57	
+523	Eli Heidenreich	RB	PIT	170								276.04	
+524	Odell Beckham	WR	Free Agent	168.7					215.4	234.04		275.05	
+525	Roman Wilson	WR	PIT	169.9					215.9	231.57		275.82	
+526	Michael Penix	QB	ATL	169.1	227.9				208.9	192.85	284.5	257.66	151
+527	Myles Price	WR	MIN	169.9					216	236.75		273.09	
+528	Kevin Coleman	WR	MIA	170.1					216	236.52		273.47	
+529	Hollywood Brown	WR	PHI	169.8					215.9	236.98		274.4	
+530	Elic Ayomanor	WR	TEN	169.9	241.5				215.9	218.03		276.2	
+531	KaVontae Turpin	WR	DAL	169.6					215.9	237.47		274.57	
+532	Elijah Sarratt	WR	BAL	169.9	229.2				215.7	227.22		280.24	
+533	Chimere Dike	WR	TEN	169.9	229.4				215.9	237		270.56	
+534	Colbie Young	WR	CIN	169.8					215.9	237.44		275.19	
+535	Luke McCaffrey	WR	WAS	169.9					216	237.48		275.24	
+536	Marvin Mims	WR	DEN	170	219.5				215.9	236.91		280.97	
+537	Treylon Burks	WR	WAS	170					215.9	237.66		275.11	
+538	Brenen Thompson	WR	LAC	170					215.9	237.76		275.4	
+539	Taysom Hill	TE	Free Agent	169.9						230.72		273.82	
+540	Barion Brown	WR	NO	169.9					215.9	239.62		273.91	
+541	Tyson Bagent	QB	CHI	169.9					216	237.15		276.81	
+542	Tory Horton	WR	SEA	170	228.7				215.5	236.94		273.82	
+543	Kyle Williams	WR	NE	169.9	222.1			227.75	214.8	238.08		278.22	
+544	Frank Gore	RB	BUF	169.9						232.4		273.19	
+545	Jonnu Smith	TE	GB	169.9					215.9	237.48		277.47	
+546	Mac Jones	QB	SF	169.8					215.9	237.48		277.63	211
+547	Tutu Atwell	WR	LA	169.8					215.9	237.7		278.09	
+548	Anthony Richardson	QB	IND	170					215.9	237.29		278.59	
+549	Isaac Guerendo	RB	SF	170					216	241.29		274.66	
+550	Antonio Williams	WR	WAS	170	235.8			224	214	178.99	337.25	220.61	
+551	Joseph Ngata	WR	Free Agent	170	281.8								
+552	J.J. McCarthy	QB	NYG	169.3	224.2				216	242.29		277.86	
+553	Darius Slayton	WR	IND	170					215.9	237.35		280.76	
+554	Olamide Zaccheaus	WR	ATL	169.9					216	238.5		280.14	
+555	Joe Flacco	QB	CIN	169.8					216	237.43		281.33	
+556	DeMario Douglas	WR	NE	169.9				225.33	214.2	174.03	301.25	272.33	222
+557	Demarcus Robinson	WR	SF	169.9				197.67	215.9	203.61	299.92	270.4	
+558	Lawrence Cager	TE	Free Agent	170	282.8								
+559	Tyler Higbee	TE	LA	169.8					216	240		279.88	
+560	Noah Gray	TE	KC	169.7					216	238.89		281.77	
+561	Tez Johnson	WR	TB	169.9					215.9	241.54		279.09	
+562	Khalil Herbert	RB	ATL	170						237.07		273.18	
+563	Theo Johnson	TE	NYG	170	232.2				215.9	239.62		276.21	
+564	Phil Mafah	RB	NYG	170						237		274.23	
+565	Jerome Ford	RB	MIN	170						236.46		274.87	
+566	Trevor Etienne	RB	CAR	169.9						236.58		274.92	
+567	Will Shipley	RB	PHI	169.8						237.29		274.32	
+568	Malik Benson	WR	LV	169.9						236.71		274.91	
+569	Audric Estime	RB	Free Agent	170	237.4				216	237.64		275.59	
+570	Zonovan Knight	RB	ARI	170						238.67		273.79	
+571	Max Klare	TE	LA	170	248.8				216			275.16	
+572	Jermar Jefferson	RB	Free Agent	169.9	285.5								
+573	Nikola Kalinic	TE	CHI	170	286.8								
+574	Trey Benson	RB	ARI	170	255.2				216			272.78	
+575	Mike Gesicki	TE	CIN	169.7					214.2	211.18	280.17	272.17	205
+576	Sean Tucker	RB	TB	170	243.9			228.33	215	215.85	307.33	227.2	
+577	Charlie Kolar	TE	LAC	170					209.8	236.77	256.92	275.78	208
+578	Jody Fortson	TE	Free Agent	170	291								
+579	Jarquez Hunter	RB	MIA	170	240.6					236.91		274.7	
+580	Michael Trigg	TE	DAL	169.8	249.7							273.08	
+581	Chris Tyree	WR	Free Agent		232								
+582	Zachariah Branch	WR	ATL	169.8	211.5			229.25	208.4	225.06	345.92	235.01	
+583	Colby Parkinson	TE	LA	169.8	251.4				212.7	221.63	299	242.67	210
+584	Shedeur Sanders	QB	CLE	169.6	236.1				214.7	220.18	292.83	264.59	178
+585	Mack Hollins	WR	NE	169.9				217	216	186.37	333.42	277.41	
+586	Kendre Miller	RB	NO	170	224.8			205	215.9	217.43	328.08	272.35	
+587	Tua Tagovailoa	QB	ATL	169.8	236.5				214.4	241	302.75	243.26	212
+588	Keon Coleman	WR	BUF	169.2	234.8			233	211.8	192.68	337	264.01	
+589	Dallin Holker	TE	NO	170	299.6								
+590	Jordan James	RB	SF	169.9					215.4	234.87	313.17	241.04	227
+591	Raylen Sharpe	WR	Free Agent		235								
+592	Darnell Mooney	WR	NYG	170	249.2			238.5	215	200.35	327.58	244.87	
+593	Germie Bernard	WR	PIT	169.8	229.8			244	207.7	219.45	315.83	259.02	230
+594	David White	WR	BUF		235.5								
+595	James Conner	RB	ARI	170	230.8			234.67	215.7	221.85	332.42	243.17	
+596	Jaydon Blue	RB	PHI	170	228.6				215.8	226.88	344.33	227.95	
+597	Jameis Winston	QB	NYG	169.4					215.9	183.08	329.75	281.32	
+598	Tyquan Thornton	WR	KC	169.4					213.8	194.9	327.75	275.7	
+599	Drake Stoops	WR	Free Agent		236.4								
+600	Ollie Gordon	RB	MIA	167.5				221.33	216	215.91	328.5	274.77	
+601	Quali Conley	RB	Free Agent		238								
+602	Troy Franklin	WR	DEN	169.9	241.8				215	225.96	337.83	239.47	
+603	Xavier Hutchinson	WR	HOU	170					215.8	189.04	344.75	275.18	
+604	Mason Taylor	TE	NYJ	170	224.3				215.6	237.55	313.58	273.06	225
+605	Jack Bech	WR	LV	170	238.2			218	215.6	218.51	340.25	274.12	
+606	Jahan Dotson	WR	ATL	170				228	215.4	208.55	337.42	276.38	
+607	Bryce Lance	WR	NO	169.9				225	215.7	221.68	330.83	275.46	
+608	Kendrick Bourne	WR	ARI	170					215.9	192.12	343.25	280.69	
+609	LeQuint Allen	RB	JAC	170				205.5	216	237.03	347.75	272.12	
+610	AJ Dillon	RB	CAR	169.8					216	215.77	334	273.58	
+611	Eli Raridon	TE	NE	170					215.4	241.17	306.08	277.67	224
+612	Zavion Thomas	WR	CHI	169.9				229.33	210.8	234.29	338.5	274.2	
+613	Carson Beck	QB	ARI	169.9					215.6	239.2	313.83	277.19	203
+614	Kareem Hunt	RB	Free Agent	169.9					215.6	235.46	319.58	276.94	
+615	Josh Johnson	QB	CIN	170	317.6								
+616	Atlanta Falcons	DST	ATL	169.6	228.4						330.92	247.97	
+617	Brashard Smith	RB	KC	169.7	226.3				215.9	237.59	337.17	281.31	
+618	DJ Giddens	RB	IND	170.1				222.5	216	237.17	344.5	279.02	
+619	Jake Tonges	TE	SF	170	241.4				215.5		346.83	251.69	214
+620	Dawson Knox	TE	BUF	169.2					215.8	238.83	320.5	281.61	
+621	Christian Kirk	WR	SF	169.8	241.7				216	236.57	348.75	259.58	
+622	Darnell Washington	TE	PIT	168.8					215.3	238.01	324.58	280.97	233
+623	Ty Simpson	QB	LA	169.9	241.8				216	240.22	330.25	278.59	
+624	Adam Randall	RB	BAL	170.1				232	216	236.49	348.67	275.06	
+625	Tennessee Titans	DST	TEN	169.5	270.2			224			303.75	265.11	
+626	Eli Stowers	TE	PHI	170	238.9				215.7	237.38	348.83	269.04	
+627	Cole Kmet	TE	CHI	169.6					215.8	223.5	343.5	283.22	237
+628	Indianapolis Colts	DST	IND	169.6	219						344.08	257.46	
+629	Jalen Tolbert	WR	MIA	170					215.8	237.45	340	274.85	
+630	Jarveon Howard	RB	Free Agent		248								
+631	Tampa Bay Buccaneers	DST	TB	168.9	232.4						332.58	259.43	
+632	Justin Fields	QB	KC	169.6					216	240.18	340.33	279.79	239
+633	Isaiah Davis	RB	NYJ	170				246	216	239.8	347.83	275.74	
+634	Skyler Bell	WR	BUF	169.8					214.6	236.25	348.25	278.34	
+635	Ty Johnson	RB	BUF	169.6					215.9	239.75	344.67	278.54	
+636	Erick All	TE	CIN	169.9					215.6	240.08	347.08	276.93	
+637	New Orleans Saints	DST	NO	169	244.6						339.42	246.85	
+638	Roschon Johnson	RB	CHI	169.9					215.8	243.68	346.75	273.71	
+639	Elijah Arroyo	TE	SEA	169.8					215.6	237.64	347.58	281.84	
+640	Tahj Brooks	RB	CIN	170					216	240.95	348.5	279.75	
+641	Jake Moody	K	Free Agent	169.9	333								
+642	Las Vegas Raiders	DST	LV	166.6	279.3			194			346.92	270.48	
+643	Jason Brownlee	WR	Free Agent	170	336								
+644	Carolina Panthers	DST	CAR	167.6	238.4						345.5	260.69	
+645	Younghoe Koo	K	Free Agent	169.5	339								
+646	Daniel Carlson	K	NO	169.5							345.08		
+647	Dalevon Campbell	WR	Free Agent	169.9	344.9								
+648	Blake Grupe	K	Free Agent	169.9							346.08		
+649	Jason Sanders	K	NYJ	169.5							347.33		
+650	Miles Boykin	WR	CHI		258.5								
+651	Ife Adeyi	WR	Free Agent		259								
+652	Kearis Jackson	WR	Free Agent	170	348.2								
+653	Matt Gay	K	LV	168.7	263.3						346.25		
+654	Justyn Ross	WR	Free Agent	170	349.6								
+655	Cade York	K	Free Agent	170	350								
+656	Chamon Metayer	TE	Free Agent		260.5								
+657	Riley Patterson	K	MIA	169.7	267						347.5		
+658	New York Jets	DST	NYJ	168.4	282.2			237.5			346.42	276.55	
+659	Matthew Hibner	TE	BAL	169.9							345.33	273.4	
+660	Washington Commanders	DST	WAS	169.5							345.58	275.7	
+661	Thayer Thomas	WR	Free Agent		264								
+662	Chris Brazzell	WR	CAR	169.9	400				216			276.81	
+663	Jeff Foreman	WR	Free Agent		266								
+664	Chris Conley	WR	SF	170	362.4								
+665	Caden Davis	K	Free Agent	169.7	363.5								
+666	Arizona Cardinals	DST	ARI	169.3	273						347	279.73	
+667	Ben Sauls	K	Free Agent	169.3	369								
+668	Andre Baccellia	WR	Free Agent	170	372								
+669	Rivaldo Fairweather	TE	Free Agent		272								
+670	Austin Hooper	TE	ATL	169.9	430				216			273.08	
+671	Miami Dolphins	DST	MIA	168.6	299						347.67	276.89	
+672	J'Mari Taylor	RB	JAC									273.04	
+673	Luke Floriea	WR	Free Agent									273.04	
+674	Equanimeous St. Brown	WR	Free Agent	170	377.6								
+675	Terique Owens	WR	Free Agent		274.5								
+676	Jacolby George	WR	Free Agent		276								
+677	Corey Kiner	RB	NE	169.9	487				216	249		273.85	
+678	Jaxon Janke	WR	Free Agent		279.6								
+679	Deven Thompkins	WR	LV	170	395.4								
+680	K.J. Osborn	WR	TEN	170	397.2								
+681	Brayden Willis	TE	SF	170	398								
+682	Andre Szmyt	K	CLE	169.6	342						348.08		
+683	Amari Cooper	WR	LV	169.9	405								
+684	David Sills	WR	TB	170	405								
+685	Ryan Fitzgerald	K	CAR	169.2	347						346.33		
+686	Chad Ryland	K	ARI	169.8	350						345.83		
+687	Brock Lampe	RB	BUF		288.6								
+688	Joey Slye	K	TEN	169.8	351						345.67		
+689	Dominic Zvada	K	NYG	169.3	355.3						344		
+690	Drake Dabney	TE	GB	169.9	409.3								
+691	Jacob Saylors	RB	DET	170	643.8			221.83	214.1	227.97	284.58	265.41	
+692	E.J. Warner	QB	Free Agent		290.3								
+693	British Brooks	RB	HOU	170	412								
+694	Antoine Green	WR	DET	170	412.4								
+695	Tyler Davis	TE	Free Agent		291.7								
+696	Malik Heath	WR	Free Agent	170	414								
+697	Alex Bachman	WR	LA	170	424								
+698	Tejhaun Palmer	WR	Free Agent	170	430.2								
+699	Michael Strachan	WR	Free Agent		300.5								
+700	Mike Boone	RB	Free Agent	170	435.3								
+701	Jacob Harris	WR	Free Agent		303.8								
+702	Patrick Herbert	TE	LAC	170	439								
+703	Jalen Reagor	WR	MIA	170	442								
+704	Lawrance Toafili	RB	Free Agent		306								
+705	Carter Runyon	TE	LV	170	442.7								
+706	Trent Taylor	WR	Free Agent	170	445.9								
+707	Tim Patrick	WR	NYJ	170	573				216			273.03	
+708	Jason Moore	DL	Free Agent		309.5								
+709	Luke Farrell	TE	SF	169.9	491							273.06	
+710	Terrell Jennings	RB	Free Agent	170	454.2								
+711	Jamal Agnew	WR	Free Agent	170	454.6								
+712	Xavier Smith	WR	LA	169.9	551				216				
+713	D'Ernest Johnson	RB	Free Agent	170	455								
+714	Pharaoh Brown	TE	IND	170	455.9								
+715	TJ Sheffield	WR	TEN		313								
+716	DJ Chark	WR	ATL	170	457.8								
+717	RJ Maryland	TE	Free Agent		314.8								
+718	Cedric Tillman	WR	NO	170	667.4				216	247.14		273.87	
+719	DJ Turner	WR	Free Agent	170	463								
+720	Sterling Shepard	WR	NYJ	170	507							273.09	
+721	Jordan Mims	RB	Free Agent	170	463.7								
+722	Greg Joseph	K	Free Agent	169.9	464.5								
+723	Michael Wiley	RB	Free Agent	170	465								
+724	Tre Stewart	RB	Free Agent		317.5								
+725	Robert Woods	WR	PIT	170	465.1								
+726	CJ Donaldson	RB	NO	169.8	465.5								
+727	J.J. Taylor	RB	Free Agent	169.9	466								
+728	Tai Felton	WR	MIN	169.9	692.7				216	237.59		273.71	
+729	Jackson Hawes	TE	BUF	169.9	613.5				216			273.04	
+730	Princeton Fant	TE	DAL	170	466.7								
+731	Myles Montgomery	RB	NE		363.9							273.03	
+732	A.J. Green	CB	Free Agent		318.5								
+733	Ellis Merriweather	RB	Free Agent	170	467								
+734	Will Grier	QB	CAR		318.6								
+735	Ben Sims	TE	Free Agent	170	468								
+736	Jordan Akins	TE	Free Agent	170	468								
+737	Nick Kallerup	TE	SEA	170	472.4								
+738	Gunnar Oakes	TE	Free Agent		321.5								
+739	Ameer Abdullah	RB	JAC	170	612.4					231.2		273.08	
+740	Noah Brown	WR	Free Agent	170	633.8				216			273.03	
+741	Salvon Ahmed	RB	CHI	170	640				216			273.11	
+742	Gabe Davis	WR	Free Agent	170	479.8								
+743	Trenton Irwin	WR	Free Agent	170	482								
+744	Brevin Jordan	TE	HOU	170	482.8								
+745	David Martin-Robinson	TE	TEN	170	484.7								
+746	Adam Trautman	TE	DEN	169.9	682.8				216	241			
+747	Jacob Kibodi	RB	Free Agent	170	487.2								
+748	Dante Miller	RB	Free Agent	170	487.7								
+749	Dohnte Meyers	WR	CIN	169.9	627.5					245		273.03	
+750	Camden Brown	WR	DAL	169.9	637.3					237.14		273.17	
+751	Chase Edmonds	RB	Free Agent	170	489.3								
+752	Tyrod Taylor	QB	GB	169.9	658.2				216			274.58	
+753	Mason Tipton	WR	NO	170	490								
+754	Phillip Dorsett	WR	LV	170	493.5								
+755	Beaux Collins	WR	ATL	169.9	498.1								
+756	Kole Taylor	TE	Free Agent		334.4								
+757	Darius Lassiter	WR	Free Agent		335								
+758	Messiah Swinson	TE	Free Agent		335.2								
+759	Skyy Moore	WR	GB	169.9	685.4				216			273.18	
+760	Tim Boyle	QB	Free Agent	170	503.9								
+761	Brock Wright	TE	DET	169.7	690.8				216			273.17	
+762	Kylen Granson	TE	TEN	170	505								
+763	Joshua Dobbs	QB	DET	169.9	692.3				216			273.33	
+764	Drew Lock	QB	SEA	169.5	692.7					217.14	340.17	273.58	
+765	Drew Allar	QB	PIT	169.9	699.6				216			273.06	
+766	Eric Gray	RB	CLE	170	510.3								
+767	Pierre Strong	RB	GB	170	682					237.93		273.15	
+768	Eric Tomlinson	TE	Free Agent	170	514								
+769	Cedrick Wilson	WR	Free Agent	170	514.6								
+770	Treyton Welch	TE	NO	170	516.5								
+771	Parris Campbell	WR	DAL	170	517								
+772	Chase Cota	WR	Free Agent	170	518								
+773	Graham Mertz	QB	HOU	170	521.5								
+774	Tyrell Shavers	WR	BUF	169.9	651.4				216				
+775	Michael Badgley	K	Free Agent	169.9	522.4								
+776	Michael Woods	WR	Free Agent	170	524.3								
+777	Sean Brown	WR	Free Agent		347.9								
+778	Jalon Daniels	QB	TB	170	659.3				216				
+779	Mo Alie-Cox	TE	IND	169.9	527.6								
+780	Key'Shawn Smith	WR	Free Agent		349.2								
+781	Chase Roberts	WR	Free Agent		350								
+782	Jaren Kanak	TE	TEN	170	530.2								
+783	Xavier Gipson	WR	PHI	170	531								
+784	Patrick Murtagh	TE	Free Agent		351								
+785	Blake Whiteheart	TE	CLE	169.9	533.5								
+786	Tay Martin	WR	DET	169.9	534								
+787	Samori Toure	WR	Free Agent	170	534.5								
+788	Eric Rogers	CB	Free Agent		352.8								
+789	Kenny McIntosh	RB	Free Agent	170	615.3							273.17	
+790	Xavier Restrepo	WR	TEN	170	675				216				
+791	Tyler Johnson	WR	NYJ	170	537.5								
+792	Brycen Tremayne	WR	CAR	169.9	675.5				216				
+793	Jamari Thrash	WR	Free Agent	170	538.2								
+794	Dallen Bentley	TE	DEN	170	676.7				216				
+795	Cody Thompson	WR	Free Agent	170	539								
+796	Clayton Tune	QB	Free Agent	170	540								
+797	Gerald Everett	TE	Free Agent	170	540								
+798	Josiah Deguara	TE	PHI	170	542.3								
+799	A.T. Perry	WR	Free Agent	170	542.4								
+800	Dalvin Cook	RB	Free Agent	169.9	543								
+801	Nate Adkins	TE	DEN	169.9	627.5							273	
+802	Laquon Treadwell	WR	IND	169.9	685.1				216				
+803	Marquez Valdes-Scantling	WR	LAC	170	629.8							273.06	
+804	Zamir White	RB	NO	170	631.7							273.12	
+805	Miles Sanders	RB	Free Agent	170	634.9							273.03	
+806	Ezekiel Elliott	RB	LAC	169.7	692.4				216				
+807	Trent Howland	RB	Free Agent		359.5								
+808	Hunter Renfrow	WR	Free Agent	170	694.1				216				
+809	Foster Moreau	TE	HOU	170	638.3							273	
+810	Stephen Carlson	TE	CHI	170	551.8								
+811	Zay Jones	WR	Free Agent	170	643							272.9	
+812	Malik Turner	WR	Free Agent	170	556.7								
+813	Trishton Jackson	WR	Free Agent	170	557.5								
+814	Gary Brightwell	RB	Free Agent	170	558.5								
+815	Quintin Morris	TE	JAC	170	559.5								
+816	Gardner Minshew	QB	ARI	170	677.8						338.5	274.18	
+817	Chandler Morris	QB	Free Agent		365.5								
+818	Xazavian Valladay	RB	Free Agent	169.9	562								
+819	Josh Williams	RB	TB	169.9	655.4							273.01	
+820	Jimmy Holiday	WR	KC	169.9	563								
+821	Roderick Daniels	WR	NO		366.5								
+822	Mike Williams	WR	LAC	170	563.6								
+823	Payne Durham	TE	TB	170	564								
+824	Nate Noel	RB	Free Agent		367.7								
+825	Davis Allen	TE	LA	169.9	660.7							273.03	
+826	Nick Mullens	QB	JAC	170	660							274.31	
+827	Case Keenum	QB	CHI	169.8	662							273.02	
+828	Tanner McLachlan	TE	Free Agent	170	568.7								
+829	Dean Connors	RB	LA	170	666.2							273.03	
+830	Alexander Mattison	RB	Free Agent	170	569.8								
+831	Kyle Allen	QB	BUF	169.8	665.6							274.77	
+832	Jadon Janke	WR	Free Agent		370.3								
+833	Garrett Nussmeier	QB	KC	169.9	668							273.04	
+834	DJ Rogers	TE	DAL		370.5								
+835	Giovanni Ricci	TE	Free Agent	170	571.5								
+836	Anthony Tyus	RB	CAR	169.9	572								
+837	Quentin Skinner	WR	Free Agent	170	574								
+838	Eric Saubert	TE	SEA	169.9	575.5								
+839	Tyler Conklin	TE	DET	169.9	676.4							273.05	
+840	Jaelon Darden	WR	Free Agent	170	577								
+841	Jared Wiley	TE	KC	170	677.5							273.01	
+842	Durham Smythe	TE	BAL	169.9	677.8							273.06	
+843	Jeshaun Jones	WR	MIN	169.9	577.5								
+844	Sal Cannella	TE	Free Agent	170	577.5								
+845	Austin Seibert	K	WAS	169.9	577.9								
+846	TJ Harden	RB	Free Agent		374.3								
+847	Ross Dwelley	TE	Free Agent	170	579.8								
+848	Cooper Rush	QB	ATL	169.9	681.8							273.07	
+849	Malik McClain	WR	NYJ	170	580								
+850	Ihmir Smith-Marsette	WR	CAR	170	581								
+851	Tyler Goodson	RB	DAL	169.9	683.8							273.06	
+852	J. Michael Sturdivant	WR	GB	169.9	683.9							273.16	
+853	Lenny Krieg	K	GB		375.8								
+854	Jimmy Garoppolo	QB	Free Agent	170	685.4							273.11	
+855	Sean McKeon	TE	Free Agent	170	583.5								
+856	Robert Tonyan	TE	PIT	170	687.9							273.02	
+857	Shedrick Jackson	WR	BAL	170	587								
+858	Zavier Scott	RB	CHI	170	693							273.11	
+859	Kevorian Barnes	RB	Free Agent		379								
+860	Bauer Sharp	TE	TB	170	588.2								
+861	Bo Melton	WR	GB	169.9	695							273.04	
+862	Josh Whyle	TE	GB	169.9	695.5							273.04	
+863	Dominic Lovett	WR	DET	170	589								
+864	Marcedes Lewis	TE	Free Agent	170	589.5								
+865	Arian Smith	WR	NYJ	169.9	698.7							273.04	
+866	Nate Carter	RB	KC	170	699							273.03	
+867	Jonathan Mingo	WR	DAL	169.8	699.9							273.04	
+868	Elijah Moore	WR	PHI	169.9	700							273.04	
+869	Dalen Cambre	WR	NYG	170	592.3								
+870	Drew Stevens	K	WAS	169.8	629.7						346.17		
+871	Kyle Trask	QB	Free Agent	170	593.9								
+872	Jermaine Burton	WR	Free Agent	170	594								
+873	Chase Curtis	TE	Free Agent		382.1								
+874	Jamaal Pritchett	WR	NYJ	170	595								
+875	Zach Pascal	WR	Free Agent	170	596								
+876	Kendrick Law	WR	DET	169.9	596.5								
+877	Kyron Hudson	WR	Free Agent		383.6								
+878	Josh Reynolds	WR	Free Agent	170	598.9								
+879	Cam Grandy	TE	MIN	170	599.7								
+880	Grant DuBose	WR	Free Agent	170	599.7								
+881	Carsen Ryan	TE	CLE	170	599.9								
+882	Montrell Johnson	RB	Free Agent		386								
+883	Easton Stick	QB	TB	170	602.2								
+884	Praise Olatoke	WR	Free Agent		387								
+885	Jacoby Jones	WR	Free Agent	169.9	604.6								
+886	Tyler Boyd	WR	Free Agent	170	605								
+887	Mark McNamee	K	Free Agent		389.3								
+888	David Moore	WR	CAR	170	608.8								
+889	Brenden Rice	WR	Free Agent	170	610.1								
+890	Demetric Felton	RB	WAS		390.2								
+891	Robbie Ouzts	FB	SEA	170	610.8								
+892	Jase McClellan	RB	Free Agent	170	611.4								
+893	Dan Chisena	WR	Free Agent	170	611.5								
+894	John Wolford	QB	Free Agent	170	612.3								
+895	Hayden Rucci	TE	LAC	170	613								
+896	Devin Culp	TE	Free Agent	170	613.5								
+897	Andrew Beck	FB	NYJ	170	614								
+898	Michael Carter	RB	TEN		686.5				216			273.55	
+899	DeaMonte Trayanum	RB	NYJ		569.4				216				
+900	Jeremiah Webb	WR	NE		393.5								
+901	CJ Dippre	TE	TB	170	617.1								
+902	Kay'Ron Lynch-Adams	RB	Free Agent		394.7								
+903	Tyree Jackson	TE	Free Agent	170	620.5								
+904	Keaontay Ingram	RB	Free Agent	170	620.6								
+905	Jack Stoll	TE	SF	170	621.3								
+906	Danny Gray	WR	Free Agent	170	621.7								
+907	David Bell	WR	CLE	170	622.5								
+908	Avery Williams	RB	Free Agent	170	622.7								
+909	D.J. Montgomery	WR	IND	170	623								
+910	Diontae Johnson	WR	Free Agent	170	623.1								
+911	Matthew Wright	K	Free Agent	169.9	624								
+912	JaMycal Hasty	RB	Free Agent	170	625								
+913	Chris Manhertz	TE	NYG	170	625.3								
+914	Jordan Murray	TE	Free Agent		397.7								
+915	Jack Westover	TE	WAS	170	625.5								
+916	Rushawn Baker	RB	Free Agent		398.2								
+917	Allen Robinson	WR	DET	170	627.9								
+918	Michael Burton	FB	CLE	170	627.9								
+919	Mark Redman	TE	GB	169.8	628.7								
+920	Jake Briningstool	TE	KC	169.8	629.2								
+921	Alex Erickson	WR	Free Agent	170	629.3								
+922	Jude McAtamney	K	Free Agent	169.9	629.5								
+923	Carson Steele	RB	PHI	170	629.5								
+924	Dalton Keene	TE	Free Agent		400								
+925	Brenden Bates	TE	JAC	170	631.2								
+926	D'Onta Foreman	RB	Free Agent	170	631.5								
+927	Harrison Bryant	TE	Free Agent	170	631.5								
+928	Brandon Johnson	WR	PIT	170	632.8								
+929	Clyde Edwards-Helaire	RB	Free Agent	169.9	633.3								
+930	Russell Gage	WR	Free Agent	170	634								
+931	Donovan Edwards	RB	Free Agent	170	634.3								
+932	Chris Blair	WR	ATL	170	634.5								
+933	Adrian Martinez	QB	Free Agent	169.6	635								
+934	Cornelius Johnson	WR	Free Agent	170	634.9								
+935	Zach Davidson	TE	Free Agent	170	635.3								
+936	Ke'Shawn Williams	WR	Free Agent	169.9	636								
+937	Brady Russell	FB	SEA	169.9	636								
+938	Khari Blasingame	FB	Free Agent	170	636.2								
+939	Dante Pettis	WR	SF	170	636.7								
+940	Stephen Sullivan	TE	Free Agent	170	637								
+941	Robert Henry	RB	WAS		534							273.22	
+942	Jordan Matthews	TE	Free Agent	170	638.5								
+943	Tyler Mabry	TE	Free Agent	170	639.5								
+944	Ryan Miller	WR	MIA	170	639.7								
+945	Brandon Allen	QB	Free Agent	170	640.9								
+946	Charlie Woerner	TE	ATL	170	641.5								
+947	Jha'Quan Jackson	WR	Free Agent	170	641.7								
+948	Keilan Robinson	RB	Free Agent	170	641.9								
+949	Cordarrelle Patterson	RB	Free Agent	170	642								
+950	Tim Jones	WR	JAC	170	642								
+951	Riley Nowakowski	FB	PIT	170	643.4								
+952	Irv Smith	TE	Free Agent	170	644								
+953	Ulysses Bentley	RB	Free Agent	169.9	644.1								
+954	Jeff Driskel	QB	Free Agent	170	644								
+955	Brandon Smith	WR	PIT	170	645								
+956	Kenny Yeboah	TE	Free Agent	170	645								
+957	Craig Reynolds	RB	WAS	170	646								
+958	Brennan Presley	WR	LA	169.9	646.5								
+959	Baylor Cupp	TE	Free Agent	170	646.7								
+960	Trevor Siemian	QB	Free Agent	170	646.9								
+961	Montorie Foster	WR	SEA	170	647								
+962	Will Dissly	TE	Free Agent	170	647								
+963	Xavier Weaver	WR	Free Agent	170	647								
+964	Nyheim Hines	RB	Free Agent	170	647.5								
+965	Chris Myarick	TE	LV	169.8	648								
+966	Gage Larvadain	WR	BAL	170	648								
+967	Winston Wright	WR	Free Agent		409.1								
+968	Trey Sermon	RB	ATL	169.9	649								
+969	Mecole Hardman	WR	Free Agent	170	649.3								
+970	Jaylen Johnson	WR	Free Agent	170	649.6								
+971	Jermaine Jackson	WR	Free Agent	170	650								
+972	Jeff Wilson	RB	Free Agent	170	650.3								
+973	Chris Collier	RB	LV	170	650.7								
+974	Elijah Cooks	WR	Free Agent	170	651.9								
+975	Tom Kennedy	WR	DET	169.9	652.8								
+976	Cam Akers	RB	Free Agent	169.9	652.9								
+977	Chandler Brayboy	WR	NE	170	653.3								
+978	Terrace Marshall	WR	Free Agent	170	653.8								
+979	Jake Haener	QB	Free Agent	170	654.7								
+980	Bryce Oliver	WR	HOU	170	656								
+981	Gus Edwards	RB	Free Agent	170	656.4								
+982	John Samuel Shenker	TE	LV	170	657.9								
+983	Austin Trammell	WR	JAC	170	658								
+984	Elijah Mitchell	RB	Free Agent	170	658.2								
+985	Elijah Dotson	RB	Free Agent	169.9	658.3								
+986	Mike White	QB	Free Agent	170	658.3								
+987	Alex Tecza	RB	Free Agent		414.3								
+988	Anthony Firkser	TE	Free Agent	170	661								
+989	Taylor Heinicke	QB	LAC	170	661								
+990	Aidan O'Connell	QB	LV	170	662.3								
+991	Alec Ingold	FB	LAC	169.9	662.7								
+992	TJ Luther	WR	Free Agent		416.8								
+993	Kolbe Katsis	WR	DEN	170	663.7								
+994	Kedon Slovis	QB	GB	169.9	664								
+995	Cody White	WR	LV	169.9	664								
+996	Joe Fagnano	QB	BAL	170	664								
+997	Brett Rypien	QB	TB	170	664.3								
+998	Javon Baker	WR	Free Agent	170	665.9								
+999	Hunter Luepke	FB	DAL	169.9	666								
+1000	Nick Vannett	TE	BAL	170	666								
+1001	Sam Ehlinger	QB	DEN	170	666.3								
+1002	Cole Turner	TE	MIA	170	666.3								
+1003	Cam Miller	QB	Free Agent	170	666.4								
+1004	Makai Polk	WR	Free Agent		418.3								
+1005	John Kelly	RB	Free Agent	170	666.9								
+1006	Gavin Bartholomew	TE	MIN	170	667.2								
+1007	Max Bredeson	FB	MIN	169.9	667.3								
+1008	Luke Lachey	TE	Free Agent	170	667.4								
+1009	Ben Skowronek	WR	PIT	170	667.7								
+1010	Marcus Yarns	RB	Free Agent		418.9								
+1011	Kelly Akharaiyi	WR	Free Agent		419								
+1012	Mason Kinsey	WR	Free Agent	170	668								
+1013	Seydou Traore	TE	MIA	170	668.6								
+1014	Adam Thielen	WR	PIT	170	668.8								
+1015	Julian Hill	TE	NE	170	668.8								
+1016	Malik Cunningham	WR	Free Agent	170	669								
+1017	McCallan Castles	TE	Free Agent		419.5								
+1018	Joshua Karty	K	Free Agent	169.9	669.5								
+1019	Kristian Wilkerson	WR	Free Agent	170	669.6								
+1020	Greg Zuerlein	K	NYJ	170	669.8								
+1021	Tylan Wallace	WR	CLE	170	669.8								
+1022	Athan Kaliakmanis	QB	WAS	170	670.2								
+1023	Patrick Taylor	RB	Free Agent	170	671.6								
+1024	Gary Jennings	WR	LAC	169.8	673.3								
+1025	Cameron Latu	TE	NE	170	673.1								
+1026	Hunter Long	TE	ARI	170	673.3								
+1027	Junior Bergen	WR	Free Agent	170	673.4								
+1028	Caleb Lohner	TE	DEN	170	674.6								
+1029	Anders Carlson	K	Free Agent	170	674.7								
+1030	Isaiah Neyor	WR	GB	170	674.8								
+1031	Dareke Young	WR	LV	170	676								
+1032	Kurtis Rourke	QB	SF	170	676.4								
+1033	Ricky White	WR	SEA	170	676.5								
+1034	Jaret Patterson	RB	Free Agent	170	677								
+1035	Ja'Corey Brooks	WR	Free Agent	170	677.1								
+1036	Jacardia Wright	RB	SEA	169.9	677.2								
+1037	DeeJay Dallas	RB	MIN	169.9	677.3								
+1038	Devin Leary	QB	Free Agent	170	677.3								
+1039	Jackson Meeks	TE	DET	169.9	677.8								
+1040	Tanner Arkin	TE	NE	169.8	678.1								
+1041	Lewis Bond	WR	HOU	169.9	678.4								
+1042	Montrell Washington	WR	Free Agent	170	678.8								
+1043	Deion Hankins	RB	Free Agent		424.6								
+1044	John Stephens	TE	Free Agent	170	679.2								
+1045	Brandon McManus	K	Free Agent	169.9	680.6								
+1046	Connor Heyward	FB	LV	169.9	682								
+1047	Jared Wayne	WR	HOU	170	682								
+1048	Travis Vokolek	TE	Free Agent	170	682.6								
+1049	Joe Royer	TE	CLE	170	683								
+1050	Trayveon Williams	RB	Free Agent	170	683.1								
+1051	Tip Reiman	TE	ARI	170	683.5								
+1052	Joshua Cephus	WR	Free Agent	170	684.9								
+1053	Kadarius Toney	WR	Free Agent	169.9	685.1								
+1054	Dustin Hopkins	K	Free Agent	169.9	685.5								
+1055	Grant Calcaterra	TE	PHI	170	685.8								
+1056	A.J. Henning	WR	MIA	169.9	686.6								
+1057	Ronnie Bell	WR	Free Agent	170	686.6								
+1058	Kendall Milton	RB	CIN	170	687.3								
+1059	Keleki Latu	TE	BUF	170	687.4								
+1060	Kaden Prather	WR	Free Agent	170	687.5								
+1061	Matt Prater	K	Free Agent	169.9	687.8								
+1062	Bub Means	WR	CLE	170	688								
+1063	Casey Washington	WR	CAR	170	688.3								
+1064	Thomas Fidone	TE	NYG	170	688.4								
+1065	Curtis Samuel	WR	Free Agent	170	688.8								
+1066	Ja'Lynn Polk	WR	NO	170	689.5								
+1067	D.J. Williams	RB	Free Agent	170	689.6								
+1068	Blake Watson	RB	Free Agent	170	689.9								
+1069	Erik Ezukanma	WR	Free Agent	170	690								
+1070	Kalel Mullings	RB	TEN	170	690								
+1071	Jamison Crowder	WR	WAS	170	690								
+1072	Graham Gano	K	Free Agent	169.9	691								
+1073	Braxton Berrios	WR	NYG	169.9	691.1								
+1074	Jalen Brooks	WR	ARI	169.9	691.3								
+1075	Zach Horton	TE	Free Agent	169.9	691.3								
+1076	Myles Gaskin	RB	Free Agent	170	691.3								
+1077	Shane Buechele	QB	BUF	170	691.3								
+1078	Justin Watson	WR	Free Agent	170	692.2								
+1079	Deneric Prince	RB	Free Agent	169.9	692.4								
+1080	Velus Jones	RB	SEA	170	693.3								
+1081	Geoff Swaim	TE	Free Agent	170	694								
+1082	Tommy Mellott	QB	Free Agent	170	694.1								
+1083	Ben Wooldridge	QB	Free Agent		432.3								
+1084	Russell Wilson	QB	NYG	169.9	694.8								
+1085	Allen Lazard	WR	Free Agent	170	694.8								
+1086	Ke'Shawn Vaughn	RB	Free Agent	169.9	695								
+1087	Travis Homer	RB	PIT	169.9	695.2								
+1088	Michael Pratt	QB	Free Agent	170	695.2								
+1089	Brayden Narveson	K	Free Agent	169.9	695.5								
+1090	Tyrion Davis-Price	RB	Free Agent	170	695.8								
+1091	Darrynton Evans	RB	Free Agent	170	696								
+1092	Ian Thomas	TE	LV	170	696.8								
+1093	Dez Fitzpatrick	WR	Free Agent	170	697								
+1094	Hayden Hurst	TE	LAC	170	697								
+1095	Josh Cuevas	TE	BAL	169.9	697.1								
+1096	Scotty Miller	WR	Free Agent	170	697.5								
+1097	Louis Rees-Zammit	WR	Free Agent	170	697.7								
+1098	Joshua Kelley	RB	Free Agent	170	698								
+1099	Sean Clifford	QB	CIN	170	698.4								
+1100	Justin Shorter	WR	Free Agent	170	698.5								
+1101	Will Mallory	TE	IND	170	698.5								
+1102	Trent Sherfield	WR	BUF	170	699.3								
+1103	Marquez Callaway	WR	Free Agent	170	699.3								
+1104	Amar Johnson	RB	LAC	169.9	699.5								
+1105	Johnny Mundt	TE	PHI	169.9	699.8								
+1106	Van Jefferson	WR	WAS	170	699.8								
+1107	Jakobie Keeney-James	WR	Free Agent	169.9	700.4								
+1108	Owen Wright	RB	Free Agent	170	700.4								
+1109	Dorian Thompson-Robinson	QB	Free Agent	170	700.7								
+1110	E.J. Jenkins	TE	PHI	170	700.8								
+1111	Luke Deal	TE	Free Agent		436.3								
+1112	Paul Geelen	K	Free Agent		437.3								
+1113	Taylor Morin	WR	Free Agent		438.2								
+1114	Brandon Frazier	TE	Free Agent		439.1								
+1115	Caullin Lacy	WR	Free Agent		439.5								
+1116	Cameron Sutton	CB	Free Agent		442.9								
+1117	Dorian Singer	WR	Free Agent		443.8								
+1118	Malik Knowles	WR	Free Agent		445.3								
+1119	Kyrese White	WR	NO		446								
+1120	Gavin Holmes	CB	Free Agent		449.3								
+1121	Kyle Philips	WR	Free Agent		451								
+1122	John Hoyland	K	Free Agent		451.5								
+1123	Michael Briscoe	WR	MIN		452.6								
+1124	Chris Freeman	K	Free Agent		452.8								
+1125	Nay'Quan Wright	RB	Free Agent		454								
+1126	Kye Robichaux	RB	Free Agent		455								
+1127	Reggie Brown	TE	Free Agent		455								
+1128	Collin Schlee	QB	Free Agent		456.1								
+1129	Marcus Burke	WR	Free Agent		456.4								
+1130	Robert Burns	RB	Free Agent		457.5								
+1131	Aidan Robbins	RB	Free Agent		458.1								
+1132	Kejon Owens	RB	Free Agent		459.6								
+1133	Redd Douglas	WR	Free Agent		464.9								
+1134	Joel Wilson	TE	TEN		468								
+1135	DeShawn Hanika	TE	Free Agent		468.5								
+1136	Xavier Johnson	WR	Free Agent		469.4								
+1137	Dominic Richardson	RB	Free Agent		471.2								
+1138	Mitch Van Vooren	TE	Free Agent		471.3								
+1139	Kisean Johnson	WR	Free Agent		475.1								
+1140	Elijah Tau-Tolliver	RB	Free Agent		476.3								
+1141	Mac Dalena	WR	Free Agent		476.5								
+1142	Micah Bernard	RB	Free Agent		477.6								
+1143	Louis Hansen	TE	Free Agent		481.3								
+1144	Coleman Bennett	RB	Free Agent		485								
+1145	Matthew Henry	WR	Free Agent		486								
+1146	Marcus Rosemy-Jacksaint	WR	Free Agent		488								
+1147	Jonathan Brady	WR	Free Agent		489.4								
+1148	Royce Freeman	RB	Free Agent		489.7								
+1149	Jabari Small	RB	DET		491								
+1150	Miller Moss	QB	CHI		492.9								
+1151	Evan Svoboda	TE	LAC		493								
+1152	Jalen Walthall	WR	Free Agent		499.7								
+1153	Julian Hicks	WR	SEA		506.6								
+1154	Steven Stilianos	TE	Free Agent		508.6								
+1155	Jackson Acker	FB	Free Agent		511.3								
+1156	Ethan Sanchez	K	Free Agent		511.6								
+1157	Thomas Gordon	TE	DET		512								
+1158	Phil Lutz	WR	Free Agent		520.8								
+1159	Courtney Jackson	WR	Free Agent		521.6								
+1160	Tyler Neville	TE	Free Agent		521.9								
+1161	Cortez Braham	WR	Free Agent		525								
+1162	Jaden Smith	WR	Free Agent		526.2								
+1163	Jeremiah Franklin	TE	Free Agent		527.5								
+1164	Rohan Jones	TE	Free Agent		527.7								
+1165	Eli Wilson	TE	Free Agent		530.1								
+1166	DJ Thomas-Jones	TE	Free Agent		531.3								
+1167	Ja'Quinden Jackson	RB	Free Agent		532.1								
+1168	Dontae Fleming	WR	Free Agent		534.8								
+1169	Shane Watts	RB	Free Agent		537.8								
+1170	Jahmal Banks	WR	Free Agent		537.9								
+1171	Ryan Coe	K	Free Agent		541.5								
+1172	Jamoi Mayes	WR	Free Agent		542.3								
+1173	Romello Brinson	WR	Free Agent		543								
+1174	Quentin Moore	TE	Free Agent		545								
+1175	Layne Pryor	TE	Free Agent		548.3								
+1176	Qadir Ismail	TE	CHI		548.5								
+1177	Ethan Garbers	QB	Free Agent		549.3								
+1178	Traeshon Holden	WR	Free Agent		549.6								
+1179	Tanner Taula	TE	Free Agent		551								
+1180	Alex McGough	WR	GB		552.1								
+1181	Nick DeGennaro	WR	Free Agent		556.9								
+1182	Dayton Wade	WR	Free Agent		557.4								
+1183	Luke Drzewiecki	K	Free Agent		558.3								
+1184	JaQuae Jackson	WR	Free Agent		560								
+1185	Geor'Quarius Spivey	TE	Free Agent		561.8								
+1186	Isaiah Jacobs	RB	Free Agent		561.9								
+1187	Carter Bradley	QB	Free Agent		562.1								
+1188	Julius Davis	RB	Free Agent		565								
+1189	Hal Presley	WR	Free Agent		566.9								
+1190	Nate Sudfeld	QB	Free Agent		570.7								
+1191	Patrick Gurd	TE	LV		571.8								
+1192	Noah Short	WR	Free Agent		573								
+1193	Eric McAlister	WR	Free Agent		573								
+1194	Mario Williams	WR	Free Agent		575.2								
+1195	Antwane Wells	WR	ATL		576.3								
+1196	Neal Johnson	TE	Free Agent		577.3								
+1197	Damien Alford	WR	Free Agent		579								
+1198	Hassan Hall	RB	Free Agent		580.2								
+1199	Quintez Cephus	WR	Free Agent		581								
+1200	Levi Wentz	WR	Free Agent		582.3								
+1201	Tulu Griffin	WR	Free Agent		582.3								
+1202	Stephen Gosnell	WR	BUF		589.1								
+1203	Cade McDonald	WR	Free Agent		591.8								
+1204	Aaron Anderson	WR	Free Agent		592.9								
+1205	Matt Landers	WR	Free Agent		593								
+1206	Rahsul Faison	RB	Free Agent		594.6								
+1207	JJ Galbreath	TE	Free Agent		596.6								
+1208	Mante Morrow	WR	Free Agent		597.8								
+1209	Sam Pitz	TE	Free Agent		598								
+1210	Chris Hilton	WR	Free Agent		599								
+1211	Ademola Faleye	TE	Free Agent		599.2								
+1212	Deon Jackson	RB	Free Agent		601.4								
+1213	Jack Plummer	QB	Free Agent		601.5								
+1214	John Franklin-Myers	DL	TEN		601.5								
+1215	Johnny Lumpkin	TE	Free Agent		602								
+1216	Tommy Thomas	WR	Free Agent		602.5								
+1217	Josh Kelly	WR	HOU		603								
+1218	Johnny Pascuzzi	TE	Free Agent		603.2								
+1219	Malik Rutherford	WR	Free Agent		604.8								
+1220	Spencer Brown	T	BUF		604.9								
+1221	Ahmani Marshall	RB	CAR		605.4								
+1222	Andy Isabella	WR	Free Agent		607								
+1223	Mason Pline	TE	Free Agent		607								
+1224	Sam Scott	RB	Free Agent		607.7								
+1225	Luke Wysong	WR	Free Agent		610.6								
+1226	Qualan Jones	RB	KC		610.6								
+1227	Keelan Marion	WR	Free Agent		610.8								
+1228	John Michael Gyllenborg	TE	KC		611.2								
+1229	Sincere Brown	WR	Free Agent		611.6								
+1230	Khalil Dinkins	TE	SF		612.7								
+1231	Corey Rucker	WR	LV		613								
+1232	Caden Prieskorn	TE	Free Agent		613.4								
+1233	Giles Jackson	WR	Free Agent		614								
+1234	Kentrel Bullock	RB	CIN		615.3								
+1235	Quincy Skinner	WR	GB		615.9								
+1236	Michael Jacobson	TE	Free Agent		616.3								
+1237	Sawyer Robertson	QB	Free Agent		617.1								
+1238	Jaelen Gill	WR	Free Agent		618.4								
+1239	Bryce Pierre	TE	Free Agent		618.6								
+1240	Michael Wortham	WR	JAC		618.7								
+1241	Jameson Geers	TE	ARI		619								
+1242	Stone Eby	TE	Free Agent		620								
+1243	Pat Conroy	TE	Free Agent		620.8								
+1244	Jakeem Grant	WR	ATL		621.8								
+1245	Sam Brown	WR	Free Agent		622								
+1246	Jaylon Moore	OL	KC		622.6								
+1247	Tyren Montgomery	WR	TEN		622.7								
+1248	Tanner Mordecai	QB	Free Agent		623.9								
+1249	Anderson Castle	RB	Free Agent		624								
+1250	Stanley Morgan	WR	Free Agent		625.1								
+1251	Silas Bolden	WR	Free Agent		626.7								
+1252	EJ Horton	WR	Free Agent		628								
+1253	Thomas Yassmin	TE	GB		628.9								
+1254	Gabriel Benyard	WR	Free Agent		629								
+1255	Kyle Dixon	WR	NE		630								
+1256	Trayvon Rudolph	WR	Free Agent		630								
+1257	Hayden Large	TE	CHI		632.5								
+1258	Nsimba Webster	WR	Free Agent		633								
+1259	Denzel Mims	WR	Free Agent		633.5								
+1260	Jordan Moore	WR	CIN		634.3								
+1261	John Copenhaver	TE	Free Agent		635.3								
+1262	Jaydn Ott	RB	KC		635.8								
+1263	Brett Weaver	TE	Free Agent		637								
+1264	Sammis Reyes	TE	MIN		637								
+1265	Terion Stewart	RB	Free Agent		637.1								
+1266	ShunDerrick Powell	RB	Free Agent		638								
+1267	Shawn Bowman	TE	ARI		638.2								
+1268	Trent Battle	RB	Free Agent		638.8								
+1269	Gabriel Plascencia	K	Free Agent		640.1								
+1270	E.J. Williams	WR	Free Agent		641.3								
+1271	Seth Henigan	QB	Free Agent		641.8								
+1272	Hajj-Malik Williams	QB	Free Agent		642.4								
+1273	Xavier Loyd	WR	Free Agent		643								
+1274	Cam Ross	WR	Free Agent		643.2								
+1275	Kevin Foelsch	TE	Free Agent		643.4								
+1276	John Rhys Plumlee	WR	Free Agent		643.5								
+1277	Josh Pitsenburger	RB	HOU		645.8								
+1278	Cash Jones	RB	ATL		646								
+1279	Treyvhon Saunders	WR	HOU		646.5								
+1280	Noah Thomas	WR	CIN		646.8								
+1281	Tre Watson	TE	MIA		647								
+1282	Da'Quan Felton	WR	Free Agent		647								
+1283	Blayne Taylor	WR	Free Agent		647.4								
+1284	Monaray Baldwin	WR	Free Agent		647.5								
+1285	Dillon Johnson	RB	Free Agent		649.3								
+1286	Donaven McCulley	WR	Free Agent		649.4								
+1287	Jerjuan Newton	WR	Free Agent		650								
+1288	Joseph Manjack	WR	Free Agent		650								
+1289	Dominique Dafney	TE	Free Agent		650.3								
+1290	Marvin Jones	DE	WAS		650.5								
+1291	Bryson Nesbit	TE	Free Agent		651								
+1292	Maddux Trujillo	K	Free Agent		652.3								
+1293	Brady Boyd	WR	Free Agent		652.5								
+1294	Desmond Reid	RB	Free Agent		652.5								
+1295	Alex Bullock	WR	JAC		652.9								
+1296	Michael Palardy	P	Free Agent		653								
+1297	Elijhah Badger	WR	Free Agent		653								
+1298	Tyler Moore	TE	Free Agent		653.3								
+1299	Seth Williams	WR	Free Agent		654.5								
+1300	Malick Meiga	WR	SEA		654.6								
+1301	Anthony Torres	TE	Free Agent		655								
+1302	Mekhi Mews	WR	Free Agent		655.1								
+1303	Emory Jones	QB	Free Agent		655.5								
+1304	Jaden Nixon	RB	Free Agent		655.5								
+1305	Keith Kirkwood	WR	Free Agent		655.7								
+1306	Dresser Winn	QB	Free Agent		655.8								
+1307	Noah Whittington	RB	HOU		655.9								
+1308	Connor Bazelak	QB	Free Agent		656.4								
+1309	Joshua Simon	TE	Free Agent		656.4								
+1310	Moochie Dixon	WR	Free Agent		658.1								
+1311	Isaiah Wooden	WR	Free Agent		658.5								
+1312	Jaden Bradley	WR	WAS		658.5								
+1313	Tyrone Broden	CB	Free Agent		659								
+1314	Jesse Matthews	WR	Free Agent		659.8								
+1315	Joaquin Davis	WR	Free Agent		660								
+1316	Jordan Nubin	RB	Free Agent		660.9								
+1317	Sam Hartman	QB	WAS		660.9								
+1318	Chris Evans	RB	Free Agent		660.9								
+1319	Kadarius Calloway	RB	Free Agent		661.5								
+1320	Hank Beatty	WR	Free Agent		661.6								
+1321	Dante Wright	WR	KC		661.8								
+1322	Jason Bean	QB	Free Agent		662								
+1323	Trebor Pena	WR	JAC		662.5								
+1324	JP Richardson	WR	CHI		662.5								
+1325	Ethan Conner	TE	Free Agent		662.6								
+1326	Octavian Smith	WR	Free Agent		663								
+1327	Barika Kpeenu	RB	Free Agent		663								
+1328	Sam Pinckney	WR	Free Agent		663.3								
+1329	Jalen White	RB	Free Agent		663.3								
+1330	Jimmy Bell	TE	Free Agent		663.8								
+1331	Jake Fromm	QB	DET		664.4								
+1332	Heinrich Haarberg	TE	Free Agent		664.5								
+1333	Kobe Prentice	WR	Free Agent		664.5								
+1334	Jack Velling	TE	ATL		664.6								
+1335	N'Keal Harry	TE	Free Agent		665.1								
+1336	Donovan Peoples-Jones	WR	Free Agent		665.3								
+1337	Alex Hale	K	Free Agent		665.7								
+1338	Will Sheppard	WR	MIA		666								
+1339	Lucky Jackson	WR	DET		666.6								
+1340	Ben Patterson	WR	Free Agent		666.9								
+1341	Leonard Taylor	DT	NE		668								
+1342	Josh Pitsenberger	RB	Free Agent		669.2								
+1343	Payton Thorne	QB	Free Agent		669.4								
+1344	Jordan Bly	WR	Free Agent		669.5								
+1345	Ken Seals	QB	Free Agent		669.9								
+1346	Kole Wilson	WR	Free Agent		670.3								
+1347	Kyron Drones	QB	Free Agent		670.3								
+1348	Laith Marjan	K	Free Agent		670.7								
+1349	Cornell Powell	WR	Free Agent		670.8								
+1350	Matthew Caldwell	QB	LA		671.2								
+1351	Jonathan Kim	K	Free Agent		671.4								
+1352	Ja'Mori Maclin	WR	BUF		671.4								
+1353	Jermaine Terry	TE	Free Agent		671.5								
+1354	Brett Gabbert	QB	Free Agent		671.6								
+1355	Max Mang	TE	Free Agent		671.6								
+1356	Kazmeir Allen	RB	Free Agent		671.6								
+1357	Al-Jay Henderson	RB	NYJ		671.7								
+1358	Anthony Hankerson	RB	Free Agent		671.8								
+1359	Jacob De Jesus	WR	Free Agent		671.9								
+1360	Pokey Wilson	WR	Free Agent		673								
+1361	Austin Reed	QB	Free Agent		674								
+1362	Marcus Sanders	WR	Free Agent		674.4								
+1363	Mason Shipley	K	Free Agent		674.6								
+1364	Justin Lockhart	WR	Free Agent		674.9								
+1365	Ja'seem Reed	WR	CAR		676.8								
+1366	Ian Book	QB	Free Agent		676.9								
+1367	Jacob Clark	QB	Free Agent		677								
+1368	Bryce Perkins	QB	Free Agent		677.3								
+1369	Dan Villari	TE	LA		677.3								
+1370	Jordan Petaia	TE	Free Agent		678								
+1371	Jordan Waters	RB	LA		678.3								
+1372	Tanner Knue	WR	Free Agent		678.6								
+1373	Hunter Dekkers	QB	Free Agent		678.6								
+1374	Will Ferrin	K	Free Agent		678.8								
+1375	Jeff Caldwell	WR	KC		679.4								
+1376	Isaiah Winstead	WR	Free Agent		679.8								
+1377	Lucas Scott	FB	Free Agent		679.9								
+1378	Squirrel White	WR	CHI		680.3								
+1379	Kevin Harris	RB	Free Agent		680.5								
+1380	Cole Burgess	WR	Free Agent		681								
+1381	Zakhari Franklin	WR	Free Agent		681.3								
+1382	B.T. Potter	K	Free Agent		681.3								
+1383	Oscar Cardenas	TE	Free Agent		681.4								
+1384	Jerand Bradley	TE	Free Agent		681.5								
+1385	Chris Smith	SAF	Free Agent		681.8								
+1386	Davon Booth	RB	IND		683								
+1387	Dae'Quan Wright	TE	Free Agent		684.1								
+1388	Joey Aguilar	QB	JAC		684.4								
+1389	Lance Mason	TE	Free Agent		685.2								
+1390	Bryson Green	WR	Free Agent		685.2								
+1391	Taylor Elgersma	QB	Free Agent		685.3								
+1392	Daniel Jackson	WR	Free Agent		685.5								
+1393	Matt Lauter	TE	Free Agent		685.5								
+1394	Jalin Conyers	TE	Free Agent		686.2								
+1395	Ian Wheeler	RB	Free Agent		687.3								
+1396	Rodney Hammond	RB	Free Agent		687.4								
+1397	Deon Cain	WR	Free Agent		687.5								
+1398	Rashod Owens	WR	Free Agent		687.8								
+1399	Harrison Wallace	WR	ARI		688.3								
+1400	Logan Woodside	QB	Free Agent		688.6								
+1401	Omari Evans	WR	KC		689.7								
+1402	Sone Ntoh	RB	Free Agent		689.8								
+1403	Tommy Sweeney	TE	Free Agent		690								
+1404	Roman Hemby	RB	LV		691								
+1405	Garrett Greene	WR	TB		692.3								
+1406	Xavier Guillory	WR	BAL		692.3								
+1407	Kaidon Salter	QB	Free Agent		692.4								
+1408	Dontae McMillan	RB	Free Agent		692.9								
+1409	Nathan Peterman	QB	Free Agent		693.2								
+1410	Sahmir Hagans	WR	Free Agent		694								
+1411	Will Pauling	WR	SF		694								
+1412	Stevo Klotz	TE	Free Agent		694.1								
+1413	Eli Pancol	WR	IND		694.3								
+1414	Miles Kitselman	TE	DET		694.9								
+1415	Tre' McKitty	TE	Free Agent		695.2								
+1416	Eric Rivers	WR	TB		695.3								
+1417	J.J. Jones	WR	Free Agent		695.4								
+1418	Dean Patterson	WR	TB		695.5								
+1419	Jordan Hudson	WR	DAL		695.8								
+1420	Kawaan Baker	WR	Free Agent		696								
+1421	O'Mega Blake	WR	Free Agent		696.8								
+1422	Cameron Dorner	WR	NE		697.2								
+1423	Eni Falayi	TE	Free Agent		697.3								
+1424	Max Tomczak	WR	Free Agent		698								
+1425	Julian Fleming	WR	Free Agent		698.3								
+1426	Josh Kattus	TE	Free Agent		699.2								
+1427	Kinkead Dent	QB	JAC		699.3								
+1428	Jordon Vaughn	RB	Free Agent		699.4								
+1429	John Jiles	WR	Free Agent		699.4								
+1430	Cody Hardy	TE	NYJ		699.5								
+1431	Toa Taua	RB	Free Agent		699.7								
+1432	Marcus Major	RB	Free Agent		699.7								
+1433	Lake McRee	TE	PIT		700.3								
+1434	Seth Green	TE	Free Agent		700.6								
+1435	Omari Kelly	WR	Free Agent		700.8								
