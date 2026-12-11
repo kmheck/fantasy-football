@@ -82,7 +82,7 @@ public class FantasyProsProjectionsFileReader extends StatisticsFileReader
               {
                   offensivePlayer.setNFLTeam(NFLTeam.Unknown);
               }
-              offensivePlayer.setPlayerPosition(Position.QUARTER_BACK);
+              offensivePlayer.setPlayerPosition(Position.QB);
 
               StatisticalProjections projections = new StatisticalProjections();
               projections.setCategoryProjection(ScoringCategory.PASSING_YARDS, Double.valueOf(items[4]));
@@ -108,10 +108,10 @@ public class FantasyProsProjectionsFileReader extends StatisticsFileReader
               projectedStats.setRushingTDs(Double.valueOf(items[9]));
               projectedStats.setFumbles(Double.valueOf(items[8]));
 
-              projectedStats.calculateFantasyPoints(Position.QUARTER_BACK);
+              projectedStats.calculateFantasyPoints(Position.QB);
               offensivePlayer.setProjectedStats(projectedStats);
 
-              PlayerPositionCollection.Instance().addPlayerToPosition(offensivePlayer, Position.QUARTER_BACK);
+              PlayerPositionCollection.Instance().addPlayerToPosition(offensivePlayer, Position.QB);
 
 //              System.out.println("Offensive Player: " + offensivePlayer.toString());
           }
@@ -170,7 +170,7 @@ public class FantasyProsProjectionsFileReader extends StatisticsFileReader
               {
                   offensivePlayer.setNFLTeam(NFLTeam.Unknown);
               }
-              offensivePlayer.setPlayerPosition(Position.RUNNING_BACK);
+              offensivePlayer.setPlayerPosition(Position.RB);
 
               StatisticalProjections projections = new StatisticalProjections();
               projections.setCategoryProjection(ScoringCategory.RUSHING_YARDS, Double.valueOf(items[3]));
@@ -195,11 +195,11 @@ public class FantasyProsProjectionsFileReader extends StatisticsFileReader
               projectedStats.setReceivingTDs(Double.valueOf(items[7]));
               projectedStats.setFumbles(Double.valueOf(items[8]));
 
-              projectedStats.calculateFantasyPoints(Position.RUNNING_BACK);
+              projectedStats.calculateFantasyPoints(Position.RB);
               offensivePlayer.setProjectedStats(projectedStats);
 
 
-              PlayerPositionCollection.Instance().addPlayerToPosition(offensivePlayer, Position.RUNNING_BACK);
+              PlayerPositionCollection.Instance().addPlayerToPosition(offensivePlayer, Position.RB);
 
 //              System.out.println("Offensive Player: " + offensivePlayer.toString());
           }
@@ -259,7 +259,7 @@ public class FantasyProsProjectionsFileReader extends StatisticsFileReader
               {
                   offensivePlayer.setNFLTeam(NFLTeam.Unknown);
               }
-              offensivePlayer.setPlayerPosition(Position.WIDE_RECEIVER);
+              offensivePlayer.setPlayerPosition(Position.WR);
 
               StatisticalProjections projections = new StatisticalProjections();
               projections.setCategoryProjection(ScoringCategory.RUSHING_YARDS, Double.valueOf(items[6]));
@@ -284,10 +284,10 @@ public class FantasyProsProjectionsFileReader extends StatisticsFileReader
               projectedStats.setReceivingTDs(Double.valueOf(items[4]));
               projectedStats.setFumbles(Double.valueOf(items[8]));
 
-              projectedStats.calculateFantasyPoints(Position.WIDE_RECEIVER);
+              projectedStats.calculateFantasyPoints(Position.WR);
               offensivePlayer.setProjectedStats(projectedStats);
 
-              PlayerPositionCollection.Instance().addPlayerToPosition(offensivePlayer, Position.WIDE_RECEIVER);
+              PlayerPositionCollection.Instance().addPlayerToPosition(offensivePlayer, Position.WR);
 
 //              System.out.println("Offensive Player: " + offensivePlayer.toString());
           }
@@ -345,7 +345,7 @@ public class FantasyProsProjectionsFileReader extends StatisticsFileReader
               {
                   offensivePlayer.setNFLTeam(NFLTeam.Unknown);
               }
-              offensivePlayer.setPlayerPosition(Position.TIGHT_END);
+              offensivePlayer.setPlayerPosition(Position.TE);
 
               StatisticalProjections projections = new StatisticalProjections();
               projections.setCategoryProjection(ScoringCategory.RECEPTIONS, Double.valueOf(items[2]));
@@ -366,10 +366,10 @@ public class FantasyProsProjectionsFileReader extends StatisticsFileReader
               projectedStats.setReceivingTDs(Double.valueOf(items[4]));
               projectedStats.setFumbles(Double.valueOf(items[5]));
 
-              projectedStats.calculateFantasyPoints(Position.TIGHT_END);
+              projectedStats.calculateFantasyPoints(Position.TE);
               offensivePlayer.setProjectedStats(projectedStats);
 
-              PlayerPositionCollection.Instance().addPlayerToPosition(offensivePlayer, Position.TIGHT_END);
+              PlayerPositionCollection.Instance().addPlayerToPosition(offensivePlayer, Position.TE);
 
 //              System.out.println("Offensive Player: " + offensivePlayer.toString());
           }
@@ -426,7 +426,7 @@ public class FantasyProsProjectionsFileReader extends StatisticsFileReader
               {
                   offensivePlayer.setNFLTeam(NFLTeam.Unknown);
               }
-              offensivePlayer.setPlayerPosition(Position.KICKER);
+              offensivePlayer.setPlayerPosition(Position.K);
 
               StatisticalProjections projections = new StatisticalProjections();
               projections.setCategoryProjection(ScoringCategory.FIELD_GOALS, Double.valueOf(items[2]));
@@ -443,10 +443,10 @@ public class FantasyProsProjectionsFileReader extends StatisticsFileReader
               projectedStats.setFieldGoals(Double.valueOf(items[2]));
               projectedStats.setExtraPoints(Double.valueOf(items[4]));
 
-              projectedStats.calculateFantasyPoints(Position.KICKER);
+              projectedStats.calculateFantasyPoints(Position.K);
               offensivePlayer.setProjectedStats(projectedStats);
 
-              PlayerPositionCollection.Instance().addPlayerToPosition(offensivePlayer, Position.KICKER);
+              PlayerPositionCollection.Instance().addPlayerToPosition(offensivePlayer, Position.K);
 
 //              System.out.println("Offensive Player: " + offensivePlayer.toString());
           }
@@ -507,7 +507,7 @@ public class FantasyProsProjectionsFileReader extends StatisticsFileReader
                     System.out.println("Uh oh - could not parse NFL team for a team defense - " + items[0]);
                 }
 
-                teamDefense.setPlayerPosition(Position.TEAM_DEFENSE);
+                teamDefense.setPlayerPosition(Position.DST);
 
                 StatisticalProjections projections = new StatisticalProjections();
                 projections.setCategoryProjection(ScoringCategory.RETURNS_FOR_TD, Double.valueOf(items[5]));
@@ -537,7 +537,7 @@ public class FantasyProsProjectionsFileReader extends StatisticsFileReader
                 teamDefense.setProjectedStats(projectedStats);
 
 //                System.out.println("Team Defense: " + teamDefense.toString());
-                PlayerPositionCollection.Instance().addPlayerToPosition(teamDefense, Position.TEAM_DEFENSE);
+                PlayerPositionCollection.Instance().addPlayerToPosition(teamDefense, Position.DST);
             }
             reader.close();
         }
@@ -598,7 +598,7 @@ public class FantasyProsProjectionsFileReader extends StatisticsFileReader
               {
                   idp.setNFLTeam(NFLTeam.Unknown);
               }
-              idp.setPlayerPosition(Position.INDIVIDUAL_DEFENSIVE_PLAYER);
+              idp.setPlayerPosition(Position.IDP);
 
               StatisticalProjections projections = new StatisticalProjections();
               projections.setCategoryProjection(ScoringCategory.SACKS, Double.valueOf(items[5]));
@@ -629,7 +629,7 @@ public class FantasyProsProjectionsFileReader extends StatisticsFileReader
 
               idp.setProjectedStats(idpProjectedStats);
 
-              PlayerPositionCollection.Instance().addPlayerToPosition(idp, Position.INDIVIDUAL_DEFENSIVE_PLAYER);
+              PlayerPositionCollection.Instance().addPlayerToPosition(idp, Position.IDP);
 
 //              System.out.println("Individual Defensive Player: " + idp.toString());
           }
@@ -642,6 +642,81 @@ public class FantasyProsProjectionsFileReader extends StatisticsFileReader
         }
 
     }
+
+	@Override
+	//Note that this method must be called only after all the player statistic files
+	//have been read and the PlayerPositionCollection is filled
+	public void readADPFile() 
+	{
+		// TODO Auto-generated method stub
+        System.out.println("FantasyProsProjectionsFileReader.readADPFile()");
+        
+        
+        try
+        {
+          System.out.println("Attempting to read file: " + this.adpFile.getAbsolutePath());
+          String year = extractYearFromFileName(this.adpFile.getAbsolutePath());
+          BufferedReader reader = new BufferedReader(new FileReader(this.adpFile.getAbsolutePath()));
+          String REGEX_TAB = "\t";
+
+          Pattern tab_pattern = Pattern.compile(REGEX_TAB);
+
+          String line;
+          while ((line = reader.readLine()) != null)
+          {
+            //TODO: Read and parse each line of file and store in
+            //      some sort of player collection
+//              System.out.println(line);
+
+              //TODO: Need to somehow save info into a temporary player              
+        	  OffensivePlayer tempPlayer = new OffensivePlayer();
+
+        	  
+              String[] items = tab_pattern.split(line);
+              //ADP File (fantasypros) should contain:
+              //0:  ADP value
+              //1:  Name
+              //2:  Position
+              //3:  Team
+              //4:  ESPN
+              //5:  Sleeper
+              //6:  Yahoo
+              //7:  CBS
+              //8:  RTSports
+              //9:  ...
+              
+              processName(items[1], tempPlayer);
+              double adp = Double.valueOf(items[0]);
+              try
+              {
+            	  Position pos = Position.valueOf(items[2]);
+            	  tempPlayer.setPlayerPosition(pos);
+                  Player playerInCollection = PlayerPositionCollection.Instance().findMatchingPlayer(tempPlayer, pos);
+                  if (playerInCollection != null)
+                  {
+                	  System.out.println("Setting adp value to " + adp + " for " + playerInCollection.getDisplayName());
+                	  playerInCollection.setAdpValue(adp);
+                  }
+                  else
+                  {
+                	  System.out.println("Could not find player: " + tempPlayer.getDisplayName() + " in collection");
+                  }
+              }
+              catch (IllegalArgumentException e)
+              {
+            	  System.out.println("Could not recognize position: " + items[2]);
+              }
+              
+              
+
+          }
+        }
+        catch (Exception e)
+        {
+          System.err.format("Exception occurred trying to read '%s'.", this.idpFile.getAbsolutePath());
+          e.printStackTrace();
+        }
+	}
 
 
 }

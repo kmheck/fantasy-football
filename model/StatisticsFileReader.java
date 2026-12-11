@@ -17,6 +17,8 @@ public abstract class StatisticsFileReader
     protected File teamDefenseFile = null;
     protected File idpFile = null;
     
+    protected File adpFile = null;  // adpFile not technically a statistics file, but similar
+    
     
     public abstract void readQBFile();
     public abstract void readRBFile();
@@ -25,6 +27,7 @@ public abstract class StatisticsFileReader
     public abstract void readKFile();
     public abstract void readTeamDefenseFile();
     public abstract void readIDPFile();
+    public abstract void readADPFile();
     
     protected File[] getStatisticFiles(String fileDirectory)
     {
@@ -66,6 +69,7 @@ public abstract class StatisticsFileReader
         boolean kickerFileFound = false;
         boolean teamDefenseFileFound = false;
         boolean idpFileFound = false;
+        boolean adpFileFound = false;
         String yearString = Integer.toString(year);
         if (this.statisticsFileDirectory != null)
         {
@@ -111,6 +115,11 @@ public abstract class StatisticsFileReader
                         idpFile = statisticFiles[i];
                         idpFileFound = true;
                     }
+                    else if (filename.contains("adp")&& filename.contains(yearString))
+                    {
+                        adpFile = statisticFiles[i];
+                        adpFileFound = true;
+                    }
                 } 
                 else if (statisticFiles[i].isDirectory()) 
                 {
@@ -144,6 +153,10 @@ public abstract class StatisticsFileReader
             if (!idpFileFound)
             {
                 System.out.println("Could not find IDP file for year: " + yearString + " in directory: " + this.statisticsFileDirectory);
+            }
+            if (!adpFileFound)
+            {
+                System.out.println("Could not find ADP file for year: " + yearString + " in directory: " + this.statisticsFileDirectory);
             }
             
         }
@@ -212,6 +225,17 @@ public abstract class StatisticsFileReader
         else
         {
             System.out.println("IDP file is null, will not be read...");
+        }
+
+        // Must read in this file after all other position files have been read.
+        // This is in order to fill out the player collection
+        if (this.adpFile != null)
+        {
+            readADPFile();
+        }
+        else
+        {
+            System.out.println("ADP file is null, will not be read...");
         }
         
 //        // After projection files are read, calculate diff values for

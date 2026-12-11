@@ -48,7 +48,7 @@ public class TeamDefense extends Player
         double teamDefenseFantasyPoints = 0.0;
         for (final ScoringCategory category : ScoringCategory.TeamDefenseNormalCategory)
         {
-            double pointsPerCategoryScoring = LeagueScoring.Instance().getScoring(Position.TEAM_DEFENSE, category);
+            double pointsPerCategoryScoring = LeagueScoring.Instance().getScoring(Position.DST, category);
             try
             {
                 teamDefenseFantasyPoints = teamDefenseFantasyPoints + pointsPerCategoryScoring * this.getProjections().getCategoryProjection(category);
@@ -76,8 +76,8 @@ public class TeamDefense extends Player
             e.printStackTrace();
             yardsAllowedPerGame = 320.0;
         }
-        double yardsCutoff = LeagueScoring.Instance().getScoring(Position.TEAM_DEFENSE, ScoringCategory.YARDS_ALLOWED_CUTOFF);
-        double pointsPerYardsAllowed = LeagueScoring.Instance().getScoring(Position.TEAM_DEFENSE, ScoringCategory.POINTS_PER_YARDS_ALLOWED);
+        double yardsCutoff = LeagueScoring.Instance().getScoring(Position.DST, ScoringCategory.YARDS_ALLOWED_CUTOFF);
+        double pointsPerYardsAllowed = LeagueScoring.Instance().getScoring(Position.DST, ScoringCategory.POINTS_PER_YARDS_ALLOWED);
 //        System.out.printf("Team Defense - yards allowed per game: %.0f\n", yardsAllowedPerGame);
         NormalDistribution defenseDistribution = new NormalDistribution(yardsAllowedPerGame, 80.0);
         double probabilityOfLessThan310YyardsAllowed = defenseDistribution.cumulativeProbability(yardsCutoff);
@@ -103,8 +103,8 @@ public class TeamDefense extends Player
             e.printStackTrace();
             pointsAllowedPerGame = 30.0;
         }
-        double pointsCutoff = LeagueScoring.Instance().getScoring(Position.TEAM_DEFENSE, ScoringCategory.POINTS_ALLOWED_CUTOFF);
-        double pointsPerPointsAllowed = LeagueScoring.Instance().getScoring(Position.TEAM_DEFENSE, ScoringCategory.POINTS_PER_POINTS_ALLOWED);
+        double pointsCutoff = LeagueScoring.Instance().getScoring(Position.DST, ScoringCategory.POINTS_ALLOWED_CUTOFF);
+        double pointsPerPointsAllowed = LeagueScoring.Instance().getScoring(Position.DST, ScoringCategory.POINTS_PER_POINTS_ALLOWED);
 //        System.out.printf("Team Defense - points allowed per game: %.0f\n", pointsAllowedPerGame);
         // Note - hardcoded 4.7 is the standard deviation of points per game
         NormalDistribution defensePointsDistribution = new NormalDistribution(pointsAllowedPerGame, 4.7);

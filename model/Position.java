@@ -2,7 +2,7 @@ package model;
 
 public enum Position
 {
-    QUARTER_BACK
+    QB //Quarterback
     {
         @Override
         public String toString()
@@ -10,7 +10,7 @@ public enum Position
             return "QB";
         }
     },
-    RUNNING_BACK
+    RB //Running back
     {
         @Override
         public String toString()
@@ -18,7 +18,7 @@ public enum Position
             return "RB";
         }
     },
-    WIDE_RECEIVER
+    WR // Wide Receiver
     {
         @Override
         public String toString()
@@ -26,7 +26,7 @@ public enum Position
             return "WR";
         }
     },
-    TIGHT_END
+    TE // Tight End
     {
         @Override
         public String toString()
@@ -35,7 +35,7 @@ public enum Position
         }
         
     },
-    KICKER
+    K // Kicker
     {
         @Override
         public String toString()
@@ -43,15 +43,15 @@ public enum Position
             return "K";
         }
     },
-    TEAM_DEFENSE
+    DST // Defense/Special Team
     {
         @Override
         public String toString()
         {
-            return "DEF";
+            return "DST";
         }
     },
-    INDIVIDUAL_DEFENSIVE_PLAYER
+    IDP // Individual Defensive Player
     {
         @Override
         public String toString()

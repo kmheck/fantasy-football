@@ -67,7 +67,7 @@ public class PastStatisticsFileReader extends StatisticsFileReader
               {
                   offensivePlayer.setNFLTeam(NFLTeam.Unknown);
               }
-              offensivePlayer.setPlayerPosition(Position.QUARTER_BACK);
+              offensivePlayer.setPlayerPosition(Position.QB);
               
               //TODO: Replace with reading into OffensiveStats 
               OffensiveStats offensiveStats = new OffensiveStats();
@@ -82,14 +82,14 @@ public class PastStatisticsFileReader extends StatisticsFileReader
               offensiveStats.setFumbles(0.0);
               offensiveStats.setInterceptions(Double.valueOf(items[7]));
               
-              offensiveStats.calculateFantasyPoints(Position.QUARTER_BACK);
+              offensiveStats.calculateFantasyPoints(Position.QB);
               
               //TODO: Find player in player pool, and set offensive stats to those read
               
 
               offensivePlayer.setPreviousYearStats(offensiveStats);
               
-              OffensivePlayer playerInCollection = (OffensivePlayer)PlayerPositionCollection.Instance().findMatchingPlayer(offensivePlayer, Position.QUARTER_BACK);
+              OffensivePlayer playerInCollection = (OffensivePlayer)PlayerPositionCollection.Instance().findMatchingPlayer(offensivePlayer, Position.QB);
 
               if (playerInCollection != null)
               {
@@ -155,7 +155,7 @@ public class PastStatisticsFileReader extends StatisticsFileReader
               {
                   offensivePlayer.setNFLTeam(NFLTeam.Unknown);
               }
-              offensivePlayer.setPlayerPosition(Position.RUNNING_BACK);
+              offensivePlayer.setPlayerPosition(Position.RB);
               
               OffensiveStats offensiveStats = new OffensiveStats();
               
@@ -168,9 +168,9 @@ public class PastStatisticsFileReader extends StatisticsFileReader
               offensiveStats.setReceivingYards(Double.valueOf(items[8]));
               offensiveStats.setReceivingTDs(Double.valueOf(items[9]));
               
-              offensiveStats.calculateFantasyPoints(Position.RUNNING_BACK);
+              offensiveStats.calculateFantasyPoints(Position.RB);
               
-              OffensivePlayer playerInCollection = (OffensivePlayer)PlayerPositionCollection.Instance().findMatchingPlayer(offensivePlayer, Position.RUNNING_BACK);
+              OffensivePlayer playerInCollection = (OffensivePlayer)PlayerPositionCollection.Instance().findMatchingPlayer(offensivePlayer, Position.RB);
 
               if (playerInCollection != null)
               {
@@ -235,7 +235,7 @@ public class PastStatisticsFileReader extends StatisticsFileReader
               {
                   offensivePlayer.setNFLTeam(NFLTeam.Unknown);
               }
-              offensivePlayer.setPlayerPosition(Position.WIDE_RECEIVER);
+              offensivePlayer.setPlayerPosition(Position.WR);
               
               OffensiveStats offensiveStats = new OffensiveStats();
               
@@ -248,9 +248,9 @@ public class PastStatisticsFileReader extends StatisticsFileReader
               offensiveStats.setReceivingYards(Double.valueOf(items[5]));
               offensiveStats.setReceivingTDs(Double.valueOf(items[6]));
               
-              offensiveStats.calculateFantasyPoints(Position.WIDE_RECEIVER);
+              offensiveStats.calculateFantasyPoints(Position.WR);
               
-              OffensivePlayer playerInCollection = (OffensivePlayer)PlayerPositionCollection.Instance().findMatchingPlayer(offensivePlayer, Position.WIDE_RECEIVER);
+              OffensivePlayer playerInCollection = (OffensivePlayer)PlayerPositionCollection.Instance().findMatchingPlayer(offensivePlayer, Position.WR);
 
               if (playerInCollection != null)
               {
@@ -313,7 +313,7 @@ public class PastStatisticsFileReader extends StatisticsFileReader
               {
                   offensivePlayer.setNFLTeam(NFLTeam.Unknown);
               }
-              offensivePlayer.setPlayerPosition(Position.TIGHT_END);
+              offensivePlayer.setPlayerPosition(Position.TE);
               
               OffensiveStats offensiveStats = new OffensiveStats();
               
@@ -324,9 +324,9 @@ public class PastStatisticsFileReader extends StatisticsFileReader
               offensiveStats.setReceivingYards(Double.valueOf(items[5]));
               offensiveStats.setReceivingTDs(Double.valueOf(items[6]));
               
-              offensiveStats.calculateFantasyPoints(Position.TIGHT_END);
+              offensiveStats.calculateFantasyPoints(Position.TE);
               
-              OffensivePlayer playerInCollection = (OffensivePlayer)PlayerPositionCollection.Instance().findMatchingPlayer(offensivePlayer, Position.TIGHT_END);
+              OffensivePlayer playerInCollection = (OffensivePlayer)PlayerPositionCollection.Instance().findMatchingPlayer(offensivePlayer, Position.TE);
 
               if (playerInCollection != null)
               {
@@ -388,7 +388,7 @@ public class PastStatisticsFileReader extends StatisticsFileReader
               {
                   offensivePlayer.setNFLTeam(NFLTeam.Unknown);
               }
-              offensivePlayer.setPlayerPosition(Position.KICKER);
+              offensivePlayer.setPlayerPosition(Position.K);
               
               OffensiveStats offensiveStats = new OffensiveStats();
               
@@ -398,9 +398,9 @@ public class PastStatisticsFileReader extends StatisticsFileReader
               offensiveStats.setFieldGoals(Double.valueOf(items[3]));
               offensiveStats.setExtraPoints(Double.valueOf(items[4]));
               
-              offensiveStats.calculateFantasyPoints(Position.KICKER);
+              offensiveStats.calculateFantasyPoints(Position.K);
               
-              OffensivePlayer playerInCollection = (OffensivePlayer)PlayerPositionCollection.Instance().findMatchingPlayer(offensivePlayer, Position.KICKER);
+              OffensivePlayer playerInCollection = (OffensivePlayer)PlayerPositionCollection.Instance().findMatchingPlayer(offensivePlayer, Position.K);
 
               if (playerInCollection != null)
               {
@@ -466,7 +466,7 @@ public class PastStatisticsFileReader extends StatisticsFileReader
                     System.out.println("Uh oh - could not parse NFL team for a team defense - " + items[0]);
                 }
                 
-                teamDefense.setPlayerPosition(Position.TEAM_DEFENSE);
+                teamDefense.setPlayerPosition(Position.DST);
 
                 TeamDefenseStats teamDefenseStats = new TeamDefenseStats();
                 
@@ -482,7 +482,7 @@ public class PastStatisticsFileReader extends StatisticsFileReader
                 
                 teamDefenseStats.calculateFantasyPoints();
                 
-                TeamDefense playerInCollection = (TeamDefense)PlayerPositionCollection.Instance().findMatchingPlayer(teamDefense, Position.TEAM_DEFENSE);
+                TeamDefense playerInCollection = (TeamDefense)PlayerPositionCollection.Instance().findMatchingPlayer(teamDefense, Position.DST);
 
                 if (playerInCollection != null)
                 {
@@ -554,7 +554,7 @@ public class PastStatisticsFileReader extends StatisticsFileReader
               {
                   idp.setNFLTeam(NFLTeam.Unknown);
               }
-              idp.setPlayerPosition(Position.INDIVIDUAL_DEFENSIVE_PLAYER);
+              idp.setPlayerPosition(Position.IDP);
               
               IDPStats idpStats = new IDPStats();
               
@@ -570,7 +570,7 @@ public class PastStatisticsFileReader extends StatisticsFileReader
               
               idpStats.calculateFantasyPoints();
               
-              IndividualDefensivePlayer playerInCollection = (IndividualDefensivePlayer)PlayerPositionCollection.Instance().findMatchingPlayer(idp, Position.INDIVIDUAL_DEFENSIVE_PLAYER);
+              IndividualDefensivePlayer playerInCollection = (IndividualDefensivePlayer)PlayerPositionCollection.Instance().findMatchingPlayer(idp, Position.IDP);
 
               if (playerInCollection != null)
               {
@@ -592,6 +592,12 @@ public class PastStatisticsFileReader extends StatisticsFileReader
         }
 
     }
+
+	@Override
+	public void readADPFile() {
+		// TODO Auto-generated method stub
+		System.out.println("Nothing to do here unless we find a reason to read in a prior year's ADP file.");
+	}
 
     
 }

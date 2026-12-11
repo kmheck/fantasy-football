@@ -101,14 +101,14 @@ public class TeamDefenseStats implements Serializable
     public void calculateFantasyPoints()
     {
         this.fantasyPoints = 17.0/this.games*
-                (this.sacks*LeagueScoring.Instance().getScoring(Position.TEAM_DEFENSE, ScoringCategory.SACKS) +
-                 this.interceptions*LeagueScoring.Instance().getScoring(Position.TEAM_DEFENSE, ScoringCategory.INTERCEPTIONS) +
-                 this.fumbleRecoveries*LeagueScoring.Instance().getScoring(Position.TEAM_DEFENSE, ScoringCategory.FUMBLES) +
-                 this.TDs*LeagueScoring.Instance().getScoring(Position.TEAM_DEFENSE, ScoringCategory.RETURNS_FOR_TD));
+                (this.sacks*LeagueScoring.Instance().getScoring(Position.DST, ScoringCategory.SACKS) +
+                 this.interceptions*LeagueScoring.Instance().getScoring(Position.DST, ScoringCategory.INTERCEPTIONS) +
+                 this.fumbleRecoveries*LeagueScoring.Instance().getScoring(Position.DST, ScoringCategory.FUMBLES) +
+                 this.TDs*LeagueScoring.Instance().getScoring(Position.DST, ScoringCategory.RETURNS_FOR_TD));
 
         double yardsAllowedPerGame = this.yardsAllowed/this.games;
-        double yardsCutoff = LeagueScoring.Instance().getScoring(Position.TEAM_DEFENSE, ScoringCategory.YARDS_ALLOWED_CUTOFF);
-        double pointsPerYardsAllowed = LeagueScoring.Instance().getScoring(Position.TEAM_DEFENSE, ScoringCategory.POINTS_PER_YARDS_ALLOWED);
+        double yardsCutoff = LeagueScoring.Instance().getScoring(Position.DST, ScoringCategory.YARDS_ALLOWED_CUTOFF);
+        double pointsPerYardsAllowed = LeagueScoring.Instance().getScoring(Position.DST, ScoringCategory.POINTS_PER_YARDS_ALLOWED);
 //        System.out.printf("Team Defense - yards allowed per game: %.0f\n", yardsAllowedPerGame);
         NormalDistribution defenseDistribution = new NormalDistribution(yardsAllowedPerGame, 80.0);
         double probabilityOfLessThan310YyardsAllowed = defenseDistribution.cumulativeProbability(yardsCutoff);
@@ -124,8 +124,8 @@ public class TeamDefenseStats implements Serializable
         // Excel function:
         // 17*(10-NORMINV(0.5*NORMDIST(10,E2/16,9.5,TRUE),E2/16,9.5))*NORMDIST(10,E2/16,9.5,TRUE)
         double pointsAllowedPerGame = this.pointsAllowed/this.games;
-        double pointsCutoff = LeagueScoring.Instance().getScoring(Position.TEAM_DEFENSE, ScoringCategory.POINTS_ALLOWED_CUTOFF);
-        double pointsPerPointsAllowed = LeagueScoring.Instance().getScoring(Position.TEAM_DEFENSE, ScoringCategory.POINTS_PER_POINTS_ALLOWED);
+        double pointsCutoff = LeagueScoring.Instance().getScoring(Position.DST, ScoringCategory.POINTS_ALLOWED_CUTOFF);
+        double pointsPerPointsAllowed = LeagueScoring.Instance().getScoring(Position.DST, ScoringCategory.POINTS_PER_POINTS_ALLOWED);
 //        System.out.printf("Team Defense - points allowed per game: %.0f\n", pointsAllowedPerGame);
         // Note - hardcoded 4.7 is the standard deviation of points per game
         NormalDistribution defensePointsDistribution = new NormalDistribution(pointsAllowedPerGame, 4.7);

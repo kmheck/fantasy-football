@@ -16,8 +16,19 @@ public abstract class Player implements Comparable<Player>, Serializable
     protected double fantasyPoints = 0.0;
     protected double diffValue;
     protected double relativeDiffValue;
+    protected double adpValue = 999.0; //initialize to high value in case adp is not found or used
 
-    public double getRelativeDiffValue()
+    public double getAdpValue() 
+    {
+		return adpValue;
+	}
+
+	public void setAdpValue(double adpValue) 
+	{
+		this.adpValue = adpValue;
+	}
+
+	public double getRelativeDiffValue()
     {
         return relativeDiffValue;
     }

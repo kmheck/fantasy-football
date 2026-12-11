@@ -49,7 +49,7 @@ public class AllPlayerCollection
         this.players.clear();
         
         ArrayList<Player> playersAtPosition;
-        for (Position position : EnumSet.range(Position.QUARTER_BACK, Position.INDIVIDUAL_DEFENSIVE_PLAYER))
+        for (Position position : EnumSet.range(Position.QB, Position.IDP))
         {
             if (Roster.Instance().getNumberOfStarters(position) > 0)
             {
@@ -80,7 +80,7 @@ public class AllPlayerCollection
     public void calculateRelativeDiffValues()
     {
         this.relativeDiffPlayers.clear();
-        for (Position position : EnumSet.range(Position.QUARTER_BACK, Position.INDIVIDUAL_DEFENSIVE_PLAYER))
+        for (Position position : EnumSet.range(Position.QB, Position.IDP))
         {
             Player topUndraftedPlayerAtPosition = PlayerPositionCollection.Instance().getTopUndraftedPlayerAtPosition(position);
             Player secondBestUndraftedPlayerAtPosition = PlayerPositionCollection.Instance().getSecondBestUndraftedPlayerAtPosition(position);

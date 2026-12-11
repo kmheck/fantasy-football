@@ -118,12 +118,12 @@ public class IDPStats implements Serializable
     public void calculateFantasyPoints()
     {
         this.fantasyPoints = 17.0/this.games*
-                (this.tackles*LeagueScoring.Instance().getScoring(Position.INDIVIDUAL_DEFENSIVE_PLAYER, ScoringCategory.TACKLES) +
-                 this.assists*LeagueScoring.Instance().getScoring(Position.INDIVIDUAL_DEFENSIVE_PLAYER, ScoringCategory.ASSISTS) +
-                 this.sacks*LeagueScoring.Instance().getScoring(Position.INDIVIDUAL_DEFENSIVE_PLAYER, ScoringCategory.SACKS) +
-                 this.interceptions*LeagueScoring.Instance().getScoring(Position.INDIVIDUAL_DEFENSIVE_PLAYER, ScoringCategory.INTERCEPTIONS) +
-                 this.fumbleRecoveries*LeagueScoring.Instance().getScoring(Position.INDIVIDUAL_DEFENSIVE_PLAYER, ScoringCategory.FUMBLES) +
-                 this.TDs*LeagueScoring.Instance().getScoring(Position.INDIVIDUAL_DEFENSIVE_PLAYER, ScoringCategory.RETURNS_FOR_TD));
+                (this.tackles*LeagueScoring.Instance().getScoring(Position.IDP, ScoringCategory.TACKLES) +
+                 this.assists*LeagueScoring.Instance().getScoring(Position.IDP, ScoringCategory.ASSISTS) +
+                 this.sacks*LeagueScoring.Instance().getScoring(Position.IDP, ScoringCategory.SACKS) +
+                 this.interceptions*LeagueScoring.Instance().getScoring(Position.IDP, ScoringCategory.INTERCEPTIONS) +
+                 this.fumbleRecoveries*LeagueScoring.Instance().getScoring(Position.IDP, ScoringCategory.FUMBLES) +
+                 this.TDs*LeagueScoring.Instance().getScoring(Position.IDP, ScoringCategory.RETURNS_FOR_TD));
 
     }
     public double getFantasyPoints()

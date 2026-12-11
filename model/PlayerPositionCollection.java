@@ -74,7 +74,7 @@ public class PlayerPositionCollection
             // (equal to 1/number of flex positions) for extra bodies in the mean.
             if (Roster.Instance().isAnEligibleFlexPosition(position))
             {
-                if (position == Position.RUNNING_BACK || position == Position.WIDE_RECEIVER)
+                if (position == Position.RB || position == Position.WR)
                 {
                 	System.out.println("Adding flex players to mean calculation for position:" + position.toString());
                     playersToUse = playersToUse + (Roster.Instance().getNumberOfTeamsInLeague() * 

@@ -137,7 +137,7 @@ public class DraftManager {
 	    int pickCount = 0;
 	    
         ArrayList<Player> playersAtPosition;
-        for (Position position : EnumSet.range(Position.QUARTER_BACK, Position.INDIVIDUAL_DEFENSIVE_PLAYER))
+        for (Position position : EnumSet.range(Position.QB, Position.IDP))
         {
             playersAtPosition = PlayerPositionCollection.Instance().getPositionCollection(position);
             if (playersAtPosition != null)

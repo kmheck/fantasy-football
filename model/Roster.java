@@ -168,26 +168,26 @@ public class Roster implements Serializable
             Roster.Instance().setRosterSize(this.rosterParameters.getRosterSize());
             System.out.println("Set roster size in league to: " + getRosterSize());
     
-            Roster.Instance().setNumberOfStarters(Position.QUARTER_BACK, this.rosterParameters.getNumberOfQuarterbackStarters());
-            System.out.println("Number of QB starters: " + getNumberOfStarters(Position.QUARTER_BACK));
+            Roster.Instance().setNumberOfStarters(Position.QB, this.rosterParameters.getNumberOfQuarterbackStarters());
+            System.out.println("Number of QB starters: " + getNumberOfStarters(Position.QB));
     
-            Roster.Instance().setNumberOfStarters(Position.RUNNING_BACK, this.rosterParameters.getNumberOfRunningbackStarters());
-            System.out.println("Number of RB starters: " + getNumberOfStarters(Position.RUNNING_BACK));
+            Roster.Instance().setNumberOfStarters(Position.RB, this.rosterParameters.getNumberOfRunningbackStarters());
+            System.out.println("Number of RB starters: " + getNumberOfStarters(Position.RB));
     
-            Roster.Instance().setNumberOfStarters(Position.WIDE_RECEIVER, this.rosterParameters.getNumberOfWideReceiverStarters());
-            System.out.println("Number of WR starters: " + getNumberOfStarters(Position.WIDE_RECEIVER));
+            Roster.Instance().setNumberOfStarters(Position.WR, this.rosterParameters.getNumberOfWideReceiverStarters());
+            System.out.println("Number of WR starters: " + getNumberOfStarters(Position.WR));
     
-            Roster.Instance().setNumberOfStarters(Position.TIGHT_END, this.rosterParameters.getNumberOfTightEndStarters());
-            System.out.println("Number of TE starters: " + getNumberOfStarters(Position.TIGHT_END));
+            Roster.Instance().setNumberOfStarters(Position.TE, this.rosterParameters.getNumberOfTightEndStarters());
+            System.out.println("Number of TE starters: " + getNumberOfStarters(Position.TE));
     
-            Roster.Instance().setNumberOfStarters(Position.TEAM_DEFENSE, this.rosterParameters.getNumberOfTeamDefenseStarters());
-            System.out.println("Number of Team Defense starters: " + getNumberOfStarters(Position.TEAM_DEFENSE));
+            Roster.Instance().setNumberOfStarters(Position.DST, this.rosterParameters.getNumberOfTeamDefenseStarters());
+            System.out.println("Number of Team Defense starters: " + getNumberOfStarters(Position.DST));
     
-            Roster.Instance().setNumberOfStarters(Position.KICKER, this.rosterParameters.getNumberOfKickerStarters());
-            System.out.println("Number of K starters: " + getNumberOfStarters(Position.KICKER));
+            Roster.Instance().setNumberOfStarters(Position.K, this.rosterParameters.getNumberOfKickerStarters());
+            System.out.println("Number of K starters: " + getNumberOfStarters(Position.K));
     
-            Roster.Instance().setNumberOfStarters(Position.INDIVIDUAL_DEFENSIVE_PLAYER, this.rosterParameters.getNumberOfIDPStarters());
-            System.out.println("Number of IDP starters: " + getNumberOfStarters(Position.INDIVIDUAL_DEFENSIVE_PLAYER));
+            Roster.Instance().setNumberOfStarters(Position.IDP, this.rosterParameters.getNumberOfIDPStarters());
+            System.out.println("Number of IDP starters: " + getNumberOfStarters(Position.IDP));
     
             //TODO: How to handle the "flex" positions?
             int number_of_flex_rb_wr_te = this.rosterParameters.getNumberOfFlexRBWRTEStarters();
@@ -200,14 +200,14 @@ public class Roster implements Serializable
             eligibleFlexPositions.clear();
             if (number_of_flex_rb_wr_te > 0)
             {
-                eligibleFlexPositions.add(Position.RUNNING_BACK);
-                eligibleFlexPositions.add(Position.WIDE_RECEIVER);
-                eligibleFlexPositions.add(Position.TIGHT_END);
+                eligibleFlexPositions.add(Position.RB);
+                eligibleFlexPositions.add(Position.WR);
+                eligibleFlexPositions.add(Position.TE);
             }
             else if (number_of_flex_wr_te > 0)
             {
-                eligibleFlexPositions.add(Position.WIDE_RECEIVER);
-                eligibleFlexPositions.add(Position.TIGHT_END);
+                eligibleFlexPositions.add(Position.WR);
+                eligibleFlexPositions.add(Position.TE);
             }
             Roster.Instance().setFlexPositions(eligibleFlexPositions);
 
