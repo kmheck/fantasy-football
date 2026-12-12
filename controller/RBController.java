@@ -52,6 +52,9 @@ public class RBController
     private TableColumn<Player, Double> rbDiffColumn;
 
     @FXML 
+    private TableColumn<Player, Double> rbADPColumn;
+
+    @FXML 
     private TableColumn<Player, Boolean> rbDraftedColumn;
 
     @FXML
@@ -138,8 +141,8 @@ public class RBController
         this.rbFantasyPointsColumn.setCellValueFactory(new PropertyValueFactory<Player, Double>("fantasyPoints"));
         this.rbDiffColumn = new TableColumn<Player, Double>("diff");
         this.rbDiffColumn.setCellValueFactory(new PropertyValueFactory<Player, Double>("diffValue"));
-//        this.rbDraftedColumn = new TableColumn<Player, Boolean>("drafted");
-//        this.rbDraftedColumn.setCellValueFactory(new PropertyValueFactory<Player, Boolean>("drafted"));
+        this.rbADPColumn = new TableColumn<Player, Double>("adp");
+        this.rbADPColumn.setCellValueFactory(new PropertyValueFactory<Player, Double>("adpValue"));
 
         // Attempt to get 1 digit in table cells
         TableUtility.formatTableColumnTableCell(this.rbFantasyPointsColumn);
@@ -147,6 +150,8 @@ public class RBController
         // Format diff column
         TableUtility.formatTableColumnTableCell(this.rbDiffColumn);
         
+        // Format adp column
+        TableUtility.formatTableColumnTableCell(this.rbADPColumn);
         
         //TODO: get all RBs
         this.rbData.removeAll(this.rbData);
@@ -161,9 +166,7 @@ public class RBController
             }
             this.rbTableView.setItems(this.rbData);
             this.rbTableView.getColumns().setAll
-            (this.rbPlayerColumn, this.rbNFLTeamColumn, this.rbFantasyPointsColumn, this.rbDiffColumn);
-//            this.rbTableView.getColumns().setAll
-//            (this.rbPlayerColumn, this.rbNFLTeamColumn, this.rbFantasyPointsColumn, this.rbDiffColumn, this.rbDraftedColumn);
+            (this.rbPlayerColumn, this.rbNFLTeamColumn, this.rbFantasyPointsColumn, this.rbDiffColumn, this.rbADPColumn);
             TableUtility.formatTableView(this.rbTableView);
         }
 

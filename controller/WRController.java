@@ -46,6 +46,9 @@ public class WRController
     @FXML 
     private TableColumn<Player, Double> wrDiffColumn;
 
+    @FXML 
+    private TableColumn<Player, Double> wrADPColumn;
+
     @FXML
     private TableView<Player> wrTableView;
 
@@ -131,6 +134,8 @@ public class WRController
         this.wrFantasyPointsColumn.setCellValueFactory(new PropertyValueFactory<Player, Double>("fantasyPoints"));
         this.wrDiffColumn = new TableColumn<Player, Double>("diff");
         this.wrDiffColumn.setCellValueFactory(new PropertyValueFactory<Player, Double>("diffValue"));
+        this.wrADPColumn = new TableColumn<Player, Double>("adp");
+        this.wrADPColumn.setCellValueFactory(new PropertyValueFactory<Player, Double>("adpValue"));
 
         // Attempt to get 1 digit in table cells
         TableUtility.formatTableColumnTableCell(this.wrFantasyPointsColumn);
@@ -151,7 +156,7 @@ public class WRController
                 this.wrData.add(wr);
             }
             this.wrTableView.setItems(this.wrData);
-            this.wrTableView.getColumns().setAll(this.wrPlayerColumn, this.wrNFLTeamColumn, this.wrFantasyPointsColumn, this.wrDiffColumn);
+            this.wrTableView.getColumns().setAll(this.wrPlayerColumn, this.wrNFLTeamColumn, this.wrFantasyPointsColumn, this.wrDiffColumn, this.wrADPColumn);
             TableUtility.formatTableView(this.wrTableView);
         }
 

@@ -46,6 +46,9 @@ public class TEController
     @FXML 
     private TableColumn<Player, Double> teDiffColumn;
 
+    @FXML 
+    private TableColumn<Player, Double> teADPColumn;
+
     @FXML
     private TableView<Player> teTableView;
 
@@ -131,6 +134,8 @@ public class TEController
         this.teFantasyPointsColumn.setCellValueFactory(new PropertyValueFactory<Player, Double>("fantasyPoints"));
         this.teDiffColumn = new TableColumn<Player, Double>("diff");
         this.teDiffColumn.setCellValueFactory(new PropertyValueFactory<Player, Double>("diffValue"));
+        this.teADPColumn = new TableColumn<Player, Double>("adp");
+        this.teADPColumn.setCellValueFactory(new PropertyValueFactory<Player, Double>("adpValue"));
 
         // Attempt to get 1 digit in table cells
         TableUtility.formatTableColumnTableCell(this.teFantasyPointsColumn);
@@ -150,7 +155,7 @@ public class TEController
                 teData.add(te);
             }
             this.teTableView.setItems(teData);
-            this.teTableView.getColumns().setAll(this.tePlayerColumn, this.teNFLTeamColumn, this.teFantasyPointsColumn, this.teDiffColumn);
+            this.teTableView.getColumns().setAll(this.tePlayerColumn, this.teNFLTeamColumn, this.teFantasyPointsColumn, this.teDiffColumn, this.teADPColumn);
             TableUtility.formatTableView(this.teTableView);
         }
 

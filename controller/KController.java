@@ -47,6 +47,9 @@ public class KController
     @FXML
     private TableColumn<Player, Double> kDiffColumn;
 
+    @FXML 
+    private TableColumn<Player, Double> kADPColumn;
+
     @FXML
     private TableView<Player> kTableView;
 
@@ -114,6 +117,8 @@ public class KController
         this.kFantasyPointsColumn.setCellValueFactory(new PropertyValueFactory<Player, Double>("fantasyPoints"));
         this.kDiffColumn = new TableColumn<Player, Double>("diff");
         this.kDiffColumn.setCellValueFactory(new PropertyValueFactory<Player, Double>("diffValue"));
+        this.kADPColumn = new TableColumn<Player, Double>("adp");
+        this.kADPColumn.setCellValueFactory(new PropertyValueFactory<Player, Double>("adpValue"));
 
         // Attempt to get 1 digit in table cells
         TableUtility.formatTableColumnTableCell(this.kFantasyPointsColumn);
@@ -132,7 +137,7 @@ public class KController
                 kData.add(k);
             }
             this.kTableView.setItems(kData);
-            this.kTableView.getColumns().setAll(this.kPlayerColumn, this.kNFLTeamColumn, this.kFantasyPointsColumn, this.kDiffColumn);
+            this.kTableView.getColumns().setAll(this.kPlayerColumn, this.kNFLTeamColumn, this.kFantasyPointsColumn, this.kDiffColumn, this.kADPColumn);
             TableUtility.formatTableView(this.kTableView);
         }
 

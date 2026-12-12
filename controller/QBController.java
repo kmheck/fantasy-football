@@ -48,6 +48,9 @@ public class QBController
     private TableColumn<Player, Double> qbDiffColumn;
     
     @FXML 
+    private TableColumn<Player, Double> qbADPColumn;
+
+    @FXML 
     private TableColumn<Player, Boolean> qbDraftedColumn;
 
     @FXML
@@ -145,8 +148,8 @@ public class QBController
         this.qbFantasyPointsColumn.setCellValueFactory(new PropertyValueFactory<Player, Double>("fantasyPoints"));
         this.qbDiffColumn = new TableColumn<Player, Double>("diff");
         this.qbDiffColumn.setCellValueFactory(new PropertyValueFactory<Player, Double>("diffValue"));
-//        this.qbDraftedColumn = new TableColumn<Player, Boolean>("drafted");
-//        this.qbDraftedColumn.setCellValueFactory(new PropertyValueFactory<Player, Boolean>("drafted"));
+        this.qbADPColumn = new TableColumn<Player, Double>("adp");
+        this.qbADPColumn.setCellValueFactory(new PropertyValueFactory<Player, Double>("adpValue"));
 
 //        refreshTableView();
 
@@ -168,8 +171,7 @@ public class QBController
                 this.qbData.add(qb);
             }
             this.qbTableView.setItems(this.qbData);
-            this.qbTableView.getColumns().setAll(this.qbPlayerColumn, this.qbNFLTeamColumn, this.qbFantasyPointsColumn, this.qbDiffColumn);
-//            this.qbTableView.getColumns().setAll(this.qbPlayerColumn, this.qbNFLTeamColumn, this.qbFantasyPointsColumn, this.qbDiffColumn, this.qbDraftedColumn);
+            this.qbTableView.getColumns().setAll(this.qbPlayerColumn, this.qbNFLTeamColumn, this.qbFantasyPointsColumn, this.qbDiffColumn, this.qbADPColumn);
             TableUtility.formatTableView(this.qbTableView);
         }
         else
