@@ -16,6 +16,7 @@
                 <TableColumn fx:id="topPlayerNameColumn" prefWidth="75.0" text="player" />
                 <TableColumn fx:id="topPlayerFantasyPointsColumn" prefWidth="75.0" text="fsy" />
                 <TableColumn fx:id="topPlayerDiffColumn" prefWidth="75.0" text="diff" />
+                <TableColumn fx:id="topPlayerADPColumn" prefWidth="65.0" text="adp" />
               </columns>
             </TableView>
          </children>

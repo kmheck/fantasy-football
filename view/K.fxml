@@ -17,6 +17,7 @@
                 <TableColumn fx:id="kNFLTeamColumn" prefWidth="75.0" text="Team" />
                 <TableColumn fx:id="kFantasyPointsColumn" prefWidth="76.0" text="fsy" />
                 <TableColumn fx:id="kDiffColumn" prefWidth="69.0" text="diff" />
+                <TableColumn fx:id="kADPColumn" prefWidth="65.0" text="adp" />
               </columns>
             </TableView>
          </children>

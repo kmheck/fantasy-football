@@ -17,6 +17,7 @@
                 <TableColumn fx:id="qbNFLTeamColumn" prefWidth="50.0" text="Team" />
                 <TableColumn fx:id="qbFantasyPointsColumn" prefWidth="50.0" text="fsy" />
                 <TableColumn fx:id="qbDiffColumn" prefWidth="50.0" text="diff" />
+                <TableColumn fx:id="qbADPColumn" prefWidth="65.0" text="adp" />
                 <!--  TableColumn fx:id="qbDraftedColumn" prefWidth="69.0" text="drafted" /-->
               </columns>
             </TableView>
