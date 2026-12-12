@@ -1,0 +1,1 @@
+This is the source code for a JavaFX program used for drafting players in fantasy football.  It uses projection files from fantasypros or other websites.  It has customizable league settings (i.e. - roster composition, league scoring etc.  Currently the source code is developed using the Eclipse IDE, but any good IDE would work.
