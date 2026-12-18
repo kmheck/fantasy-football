@@ -102,6 +102,7 @@ public class DraftController
             }
             this.topPlayerTableView.setItems(topPlayerData);
             this.topPlayerTableView.getColumns().setAll(this.topPlayerNameColumn, this.topPlayerFantasyPointsColumn, this.topPlayerDiffColumn, this.topPlayerADPColumn);
+            TableUtility.formatTableView(topPlayerTableView);
         }
 
         String pickCountString = Integer.toString(DraftManager.Instance().getPickCount());
@@ -118,6 +119,8 @@ public class DraftController
         this.topPlayerFantasyPointsColumn.setCellValueFactory(new PropertyValueFactory<Player, Double>("fantasyPoints"));
         this.topPlayerDiffColumn = new TableColumn<Player, Double>("rdiff");
         this.topPlayerDiffColumn.setCellValueFactory(new PropertyValueFactory<Player, Double>("relativeDiffValue"));
+        this.topPlayerADPColumn = new TableColumn<Player, Double>("adp");
+        this.topPlayerADPColumn.setCellValueFactory(new PropertyValueFactory<Player, Double>("adpValue"));
 
         this.topPlayerData.removeAll(this.topPlayerData);
 
@@ -126,6 +129,8 @@ public class DraftController
         
         // Format diff column
         TableUtility.formatTableColumnTableCell(this.topPlayerDiffColumn);
+        
+        TableUtility.formatTableColumnTableCell(topPlayerADPColumn);
         
         ArrayList<Player> players = AllPlayerCollection.Instance().getRelativeDiffPlayers();
         if (players != null)
@@ -137,9 +142,11 @@ public class DraftController
                 topPlayerData.add(player);
             }
             this.topPlayerTableView.setItems(topPlayerData);
-            this.topPlayerTableView.getColumns().setAll(this.topPlayerNameColumn, this.topPlayerFantasyPointsColumn, this.topPlayerDiffColumn);
+            this.topPlayerTableView.getColumns().setAll(this.topPlayerNameColumn, this.topPlayerFantasyPointsColumn, this.topPlayerDiffColumn, this.topPlayerADPColumn);
+            TableUtility.formatTableView(topPlayerTableView);
         }
 
+        
         String pickCountString = Integer.toString(DraftManager.Instance().getPickCount());
         this.pickCountTextField.setText(pickCountString);
     }
