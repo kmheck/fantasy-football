@@ -205,6 +205,12 @@ public class TableUtility
 //                            	setTextFill(Color.BLACK);
 //                                getStyleClass().add("undraftedPlayerBlack");
                             	setStyle("");
+                            	//TODO: compare player adp to next round pick count  and if adp exceeds
+                            	//the value, set font to italics
+                            	if (player.getAdpValue() > DraftManager.Instance().getNextRoundPickCount())
+                            	{
+                                	setStyle("-fx-font-style: italic;");
+                            	}
 //	                            	getStyleClass().add("undraftedPlayerBlack");
 //	                            	System.out.println("Attempting to set player text to black for undrafted player: " + player.getDisplayName());
 //	                            	setStyle("-fx-dark-text-color: #000000");

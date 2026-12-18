@@ -37,8 +37,27 @@ public class DraftManager {
      */
 	int pickCount;
 	
+	int nextRoundPickCount; // What the pick count will be for this draft position in the next round
+	
+	public void calculateNextRoundPickCount()
+	{
+		if (this.pickCount % Roster.Instance().getNumberOfTeamsInLeague() == 0)
+		{
+			this.nextRoundPickCount = this.pickCount + 1;
+		}
+		else
+		{
+			this.nextRoundPickCount = (Roster.Instance().getNumberOfTeamsInLeague() - this.pickCount % Roster.Instance().getNumberOfTeamsInLeague()) * 2 + this.pickCount + 1;
+		}
+		System.out.println("Next round pick calculated as " + this.nextRoundPickCount);
+	}
 
-    Stack<Player> picksStack = new Stack<Player>();
+    public int getNextRoundPickCount() 
+    {
+		return nextRoundPickCount;
+	}
+
+	Stack<Player> picksStack = new Stack<Player>();
 	
 	public void incrementPickCount()
 	{
@@ -64,6 +83,7 @@ public class DraftManager {
 		System.out.println("DraftManager.pickBookKeeping()");
 		
 		incrementPickCount();
+		calculateNextRoundPickCount();
 		picksStack.push(player);
 		if (picksStack.size() > 10)
 		{
