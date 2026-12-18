@@ -45,6 +45,9 @@ public class TeamDefenseController
 
     @FXML 
     private TableColumn<Player, Double> teamDefenseDiffColumn;
+    
+    @FXML
+    private TableColumn<Player, Double> teamDefenseADPColumn;
 
     @FXML
     private TableView<Player> teamDefenseTableView;
@@ -135,6 +138,8 @@ public class TeamDefenseController
         this.teamDefenseFantasyPointsColumn.setCellValueFactory(new PropertyValueFactory<Player, Double>("fantasyPoints"));
         this.teamDefenseDiffColumn = new TableColumn<Player, Double>("diff");
         this.teamDefenseDiffColumn.setCellValueFactory(new PropertyValueFactory<Player, Double>("diffValue"));
+        this.teamDefenseADPColumn = new TableColumn<Player, Double>("adp");
+        this.teamDefenseADPColumn.setCellValueFactory(new PropertyValueFactory<Player, Double>("adpValue"));
 
         // Attempt to get 1 digit in table cells
         TableUtility.formatTableColumnTableCell(this.teamDefenseFantasyPointsColumn);
@@ -154,7 +159,7 @@ public class TeamDefenseController
                 teamDefenseData.add(teamDefense);
             }
             this.teamDefenseTableView.setItems(teamDefenseData);
-            this.teamDefenseTableView.getColumns().setAll(this.teamDefensePlayerColumn, this.teamDefenseFantasyPointsColumn, this.teamDefenseDiffColumn);
+            this.teamDefenseTableView.getColumns().setAll(this.teamDefensePlayerColumn, this.teamDefenseFantasyPointsColumn, this.teamDefenseDiffColumn, this.teamDefenseADPColumn);
             TableUtility.formatTableView(this.teamDefenseTableView);
         }
 
