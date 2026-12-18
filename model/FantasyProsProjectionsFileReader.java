@@ -691,16 +691,39 @@ public class FantasyProsProjectionsFileReader extends StatisticsFileReader
               {
             	  Position pos = Position.valueOf(items[2]);
             	  tempPlayer.setPlayerPosition(pos);
-                  Player playerInCollection = PlayerPositionCollection.Instance().findMatchingPlayer(tempPlayer, pos);
-                  if (playerInCollection != null)
-                  {
-                	  System.out.println("Setting adp value to " + adp + " for " + playerInCollection.getDisplayName());
-                	  playerInCollection.setAdpValue(adp);
-                  }
-                  else
-                  {
-                	  System.out.println("Could not find player: " + tempPlayer.getDisplayName() + " in collection");
-                  }
+            	  // Handle DST
+            	  if (pos == Position.DST)
+            	  {
+            		  TeamDefense tempDefense = new TeamDefense();
+            		  try
+            		  {
+            			  NFLTeam nflTeam = NFLTeam.valueOf(items[3]);
+            			  tempDefense.setNFLTeam(nflTeam);
+            			  tempDefense.setTeamDefenseName(nflTeam);
+                          TeamDefense teamDefenseInCollection = (TeamDefense)PlayerPositionCollection.Instance().findMatchingPlayer(tempDefense, Position.DST);
+                          teamDefenseInCollection.setAdpValue(adp);
+            		  }
+            		  catch (IllegalArgumentException e)
+            		  {
+            			  tempDefense.setNFLTeam(NFLTeam.Unknown);
+            			  tempDefense.setTeamDefenseName(NFLTeam.Unknown);
+            			  System.out.println("Uh oh - could not parse NFL team for a team defense - " + items[1] + " (" + items[3] + ")");
+            		  }
+            		  
+            	  }
+            	  else
+            	  {
+	                  Player playerInCollection = PlayerPositionCollection.Instance().findMatchingPlayer(tempPlayer, pos);
+	                  if (playerInCollection != null)
+	                  {
+	                	  System.out.println("Setting adp value to " + adp + " for " + playerInCollection.getDisplayName());
+	                	  playerInCollection.setAdpValue(adp);
+	                  }
+	                  else
+	                  {
+	                	  System.out.println("Could not find player: " + tempPlayer.getDisplayName() + " in collection");
+	                  }
+            	  }
               }
               catch (IllegalArgumentException e)
               {
